@@ -1,0 +1,44 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.11.1
+2 info using node@v24.14.0
+3 silly config load:file:C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:F:\kerja\ngoding\test-kerja\belajarPas\.npmrc
+5 silly config load:file:C:\Users\khaer\.npmrc
+6 silly config load:file:C:\Users\khaer\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install @next/swc-wasm-nodejs@15.5.9
+8 verbose argv "install" "--save-dev" "@next/swc-wasm-nodejs@15.5.9" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:F:\kerja\ngoding\test-kerja\belajarPas\.npm-cache\_logs\2026-12-22T06_39_29_220Z-
+10 verbose logfile F:\kerja\ngoding\test-kerja\belajarPas\.npm-cache\_logs\2026-12-22T06_39_29_220Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly fetch manifest @next/swc-wasm-nodejs@15.5.9
+15 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-wasm-nodejs cache-miss
+16 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules/next
+17 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-wasm-nodejs 2356ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-wasm-nodejs set size:undefined disposed:false
+19 silly placeDep ROOT @next/swc-wasm-nodejs@ OK for: belajarpas@1.0.0 want: 15.5.9
+20 verbose type version
+21 verbose stack @next/swc-wasm-nodejs: No matching version found for @next/swc-wasm-nodejs@15.5.9.
+21 verbose stack     at module.exports (C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\node_modules\npm-pick-manifest\lib\index.js:210:23)
+21 verbose stack     at RegistryFetcher.manifest (C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\node_modules\pacote\lib\registry.js:130:54)
+21 verbose stack     at async #fetchManifest (C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1227:20)
+21 verbose stack     at async #nodeFromEdge (C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1061:19)
+21 verbose stack     at async #buildDepStep (C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:917:11)
+21 verbose stack     at async Arborist.buildIdealTree (C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:170:7)
+21 verbose stack     at async Promise.all (index 1)
+21 verbose stack     at async Arborist.reify (C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:111:5)
+21 verbose stack     at async Install.exec (C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\lib\commands\install.js:146:5)
+21 verbose stack     at async Npm.exec (C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\lib\npm.js:193:9)
+22 error code ETARGET
+23 error notarget No matching version found for @next/swc-wasm-nodejs@15.5.9.
+24 error notarget In most cases you or one of your dependencies are requesting a package version that doesn't exist.
+25 silly unfinished npm timer reify 1797921570490
+26 silly unfinished npm timer reify:loadTrees 1797921570491
+27 verbose cwd F:\kerja\ngoding\test-kerja\belajarPas
+28 verbose os Windows_NT 10.0.26300
+29 verbose node v24.14.0
+30 verbose npm  v11.11.1
+31 verbose exit 1
+32 verbose code 1
+33 error A complete log of this run can be found in: F:\kerja\ngoding\test-kerja\belajarPas\.npm-cache\_logs\2026-12-22T06_39_29_220Z-debug-0.log

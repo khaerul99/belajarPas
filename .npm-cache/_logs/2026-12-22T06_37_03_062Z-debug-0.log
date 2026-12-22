@@ -1,0 +1,1408 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.11.1
+2 info using node@v24.14.0
+3 silly config load:file:C:\Users\khaer\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:F:\kerja\ngoding\test-kerja\belajarPas\.npmrc
+5 silly config load:file:C:\Users\khaer\.npmrc
+6 silly config load:file:C:\Users\khaer\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:F:\kerja\ngoding\test-kerja\belajarPas\.npm-cache\_logs\2026-12-22T06_37_03_062Z-
+10 verbose logfile F:\kerja\ngoding\test-kerja\belajarPas\.npm-cache\_logs\2026-12-22T06_37_03_062Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly fetch manifest @tailwindcss/oxide-darwin-arm64@4.1.18
+15 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-darwin-arm64 cache-miss
+16 http cache https://registry.npmjs.org/@tailwindcss%2foxide-darwin-arm64 66ms (cache hit)
+17 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-darwin-arm64 set size:3186971 disposed:false
+18 silly fetch manifest @tailwindcss/oxide-darwin-x64@4.1.18
+19 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-darwin-x64 cache-miss
+20 http cache https://registry.npmjs.org/@tailwindcss%2foxide-darwin-x64 79ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-darwin-x64 set size:3149119 disposed:false
+22 silly fetch manifest @tailwindcss/oxide-freebsd-x64@4.1.18
+23 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-freebsd-x64 cache-miss
+24 http cache https://registry.npmjs.org/@tailwindcss%2foxide-freebsd-x64 52ms (cache hit)
+25 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-freebsd-x64 set size:3165075 disposed:false
+26 silly fetch manifest @tailwindcss/oxide-linux-arm-gnueabihf@4.1.18
+27 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm-gnueabihf cache-miss
+28 http cache https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm-gnueabihf 54ms (cache hit)
+29 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm-gnueabihf set size:3270543 disposed:false
+30 silly fetch manifest @tailwindcss/oxide-linux-arm64-musl@4.1.18
+31 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-musl cache-miss
+32 http cache https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-musl 33ms (cache hit)
+33 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-musl set size:3255324 disposed:false
+34 silly fetch manifest @tailwindcss/oxide-linux-arm64-gnu@4.1.18
+35 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-gnu cache-miss
+36 http cache https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-gnu 56ms (cache hit)
+37 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-arm64-gnu set size:3243162 disposed:false
+38 silly fetch manifest @tailwindcss/oxide-linux-x64-gnu@4.1.18
+39 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-gnu cache-miss
+40 http cache https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-gnu 45ms (cache hit)
+41 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-gnu set size:3214190 disposed:false
+42 silly fetch manifest @tailwindcss/oxide-linux-x64-musl@4.1.18
+43 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-musl cache-miss
+44 http cache https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-musl 29ms (cache hit)
+45 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-linux-x64-musl set size:3224102 disposed:false
+46 silly fetch manifest @tailwindcss/oxide-wasm32-wasi@4.1.18
+47 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-wasm32-wasi cache-miss
+48 http cache https://registry.npmjs.org/@tailwindcss%2foxide-wasm32-wasi 49ms (cache hit)
+49 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-wasm32-wasi set size:1798483 disposed:false
+50 silly fetch manifest @tailwindcss/oxide-win32-arm64-msvc@4.1.18
+51 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-win32-arm64-msvc cache-miss
+52 http cache https://registry.npmjs.org/@tailwindcss%2foxide-win32-arm64-msvc 33ms (cache hit)
+53 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-win32-arm64-msvc set size:2308029 disposed:false
+54 silly fetch manifest @tailwindcss/oxide-android-arm64@4.1.18
+55 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-android-arm64 cache-miss
+56 http cache https://registry.npmjs.org/@tailwindcss%2foxide-android-arm64 29ms (cache hit)
+57 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2foxide-android-arm64 set size:2330822 disposed:false
+58 silly placeDep ROOT @tailwindcss/oxide-android-arm64@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+59 silly placeDep ROOT @tailwindcss/oxide-darwin-arm64@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+60 silly placeDep ROOT @tailwindcss/oxide-darwin-x64@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+61 silly placeDep ROOT @tailwindcss/oxide-freebsd-x64@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+62 silly placeDep ROOT @tailwindcss/oxide-linux-arm-gnueabihf@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+63 silly placeDep ROOT @tailwindcss/oxide-linux-arm64-gnu@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+64 silly placeDep ROOT @tailwindcss/oxide-linux-arm64-musl@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+65 silly placeDep ROOT @tailwindcss/oxide-linux-x64-gnu@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+66 silly placeDep ROOT @tailwindcss/oxide-linux-x64-musl@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+67 silly placeDep ROOT @tailwindcss/oxide-wasm32-wasi@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+68 silly placeDep ROOT @tailwindcss/oxide-win32-arm64-msvc@4.1.18 OK for: @tailwindcss/oxide@4.1.18 want: 4.1.18
+69 silly fetch manifest lightningcss-darwin-x64@1.30.2
+70 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-x64 cache-miss
+71 http cache https://registry.npmjs.org/lightningcss-darwin-x64 33ms (cache hit)
+72 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-x64 set size:80374 disposed:false
+73 silly fetch manifest lightningcss-linux-x64-gnu@1.30.2
+74 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-gnu cache-miss
+75 http cache https://registry.npmjs.org/lightningcss-linux-x64-gnu 10ms (cache hit)
+76 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-gnu set size:81819 disposed:false
+77 silly fetch manifest lightningcss-win32-arm64-msvc@1.30.2
+78 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-arm64-msvc cache-miss
+79 http cache https://registry.npmjs.org/lightningcss-win32-arm64-msvc 17ms (cache hit)
+80 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-arm64-msvc set size:28346 disposed:false
+81 silly fetch manifest lightningcss-darwin-arm64@1.30.2
+82 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-arm64 cache-miss
+83 http cache https://registry.npmjs.org/lightningcss-darwin-arm64 26ms (cache hit)
+84 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-arm64 set size:80970 disposed:false
+85 silly fetch manifest lightningcss-linux-arm64-gnu@1.30.2
+86 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-gnu cache-miss
+87 http cache https://registry.npmjs.org/lightningcss-linux-arm64-gnu 17ms (cache hit)
+88 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-gnu set size:82397 disposed:false
+89 silly fetch manifest lightningcss-linux-arm-gnueabihf@1.30.2
+90 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf cache-miss
+91 http cache https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf 17ms (cache hit)
+92 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf set size:82635 disposed:false
+93 silly fetch manifest lightningcss-linux-arm64-musl@1.30.2
+94 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-musl cache-miss
+95 http cache https://registry.npmjs.org/lightningcss-linux-arm64-musl 13ms (cache hit)
+96 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-musl set size:82617 disposed:false
+97 silly fetch manifest lightningcss-linux-x64-musl@1.30.2
+98 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-musl cache-miss
+99 http cache https://registry.npmjs.org/lightningcss-linux-x64-musl 16ms (cache hit)
+100 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-musl set size:82032 disposed:false
+101 silly fetch manifest lightningcss-freebsd-x64@1.30.2
+102 silly packumentCache full:https://registry.npmjs.org/lightningcss-freebsd-x64 cache-miss
+103 http cache https://registry.npmjs.org/lightningcss-freebsd-x64 12ms (cache hit)
+104 silly packumentCache full:https://registry.npmjs.org/lightningcss-freebsd-x64 set size:44564 disposed:false
+105 silly fetch manifest lightningcss-android-arm64@1.30.2
+106 silly packumentCache full:https://registry.npmjs.org/lightningcss-android-arm64 cache-miss
+107 http cache https://registry.npmjs.org/lightningcss-android-arm64 13ms (cache hit)
+108 silly packumentCache full:https://registry.npmjs.org/lightningcss-android-arm64 set size:9371 disposed:false
+109 silly placeDep ROOT lightningcss-android-arm64@1.30.2 OK for: lightningcss@1.30.2 want: 1.30.2
+110 silly placeDep ROOT lightningcss-darwin-arm64@1.30.2 OK for: lightningcss@1.30.2 want: 1.30.2
+111 silly placeDep ROOT lightningcss-darwin-x64@1.30.2 OK for: lightningcss@1.30.2 want: 1.30.2
+112 silly placeDep ROOT lightningcss-freebsd-x64@1.30.2 OK for: lightningcss@1.30.2 want: 1.30.2
+113 silly placeDep ROOT lightningcss-linux-arm-gnueabihf@1.30.2 OK for: lightningcss@1.30.2 want: 1.30.2
+114 silly placeDep ROOT lightningcss-linux-arm64-gnu@1.30.2 OK for: lightningcss@1.30.2 want: 1.30.2
+115 silly placeDep ROOT lightningcss-linux-arm64-musl@1.30.2 OK for: lightningcss@1.30.2 want: 1.30.2
+116 silly placeDep ROOT lightningcss-linux-x64-gnu@1.30.2 OK for: lightningcss@1.30.2 want: 1.30.2
+117 silly placeDep ROOT lightningcss-linux-x64-musl@1.30.2 OK for: lightningcss@1.30.2 want: 1.30.2
+118 silly placeDep ROOT lightningcss-win32-arm64-msvc@1.30.2 OK for: lightningcss@1.30.2 want: 1.30.2
+119 silly fetch manifest @next/swc-darwin-arm64@15.5.7
+120 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 cache-miss
+121 http cache https://registry.npmjs.org/@next%2fswc-darwin-arm64 47ms (cache hit)
+122 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 set size:5941424 disposed:false
+123 silly fetch manifest @next/swc-darwin-x64@15.5.7
+124 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 cache-miss
+125 http cache https://registry.npmjs.org/@next%2fswc-darwin-x64 61ms (cache hit)
+126 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 set size:5877622 disposed:false
+127 silly fetch manifest @next/swc-linux-arm64-gnu@15.5.7
+128 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu cache-miss
+129 http cache https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu 60ms (cache hit)
+130 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu set size:5806990 disposed:false
+131 silly fetch manifest @next/swc-linux-arm64-musl@15.5.7
+132 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl cache-miss
+133 http cache https://registry.npmjs.org/@next%2fswc-linux-arm64-musl 46ms (cache hit)
+134 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl set size:5827974 disposed:false
+135 silly fetch manifest @next/swc-linux-x64-gnu@15.5.7
+136 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu cache-miss
+137 http cache https://registry.npmjs.org/@next%2fswc-linux-x64-gnu 45ms (cache hit)
+138 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu set size:5999389 disposed:false
+139 silly fetch manifest @next/swc-linux-x64-musl@15.5.7
+140 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl cache-miss
+141 http cache https://registry.npmjs.org/@next%2fswc-linux-x64-musl 55ms (cache hit)
+142 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl set size:5755629 disposed:false
+143 silly fetch manifest @next/swc-win32-arm64-msvc@15.5.7
+144 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc cache-miss
+145 http cache https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc 46ms (cache hit)
+146 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc set size:5786815 disposed:false
+147 silly placeDep ROOT @next/swc-darwin-arm64@15.5.7 OK for: next@15.5.9 want: 15.5.7
+148 silly placeDep ROOT @next/swc-darwin-x64@15.5.7 OK for: next@15.5.9 want: 15.5.7
+149 silly placeDep ROOT @next/swc-linux-arm64-gnu@15.5.7 OK for: next@15.5.9 want: 15.5.7
+150 silly placeDep ROOT @next/swc-linux-arm64-musl@15.5.7 OK for: next@15.5.9 want: 15.5.7
+151 silly placeDep ROOT @next/swc-linux-x64-gnu@15.5.7 OK for: next@15.5.9 want: 15.5.7
+152 silly placeDep ROOT @next/swc-linux-x64-musl@15.5.7 OK for: next@15.5.9 want: 15.5.7
+153 silly placeDep ROOT @next/swc-win32-arm64-msvc@15.5.7 OK for: next@15.5.9 want: 15.5.7
+154 silly fetch manifest @img/sharp-darwin-arm64@0.34.5
+155 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 cache-miss
+156 http cache https://registry.npmjs.org/@img%2fsharp-darwin-arm64 33ms (cache hit)
+157 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 set size:121284 disposed:false
+158 silly fetch manifest @img/sharp-darwin-x64@0.34.5
+159 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-x64 cache-miss
+160 http cache https://registry.npmjs.org/@img%2fsharp-darwin-x64 10ms (cache hit)
+161 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-x64 set size:119728 disposed:false
+162 silly fetch manifest @img/sharp-libvips-darwin-arm64@1.2.4
+163 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 cache-miss
+164 http cache https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 9ms (cache hit)
+165 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 set size:100090 disposed:false
+166 silly fetch manifest @img/sharp-libvips-darwin-x64@1.2.4
+167 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 cache-miss
+168 http cache https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 18ms (cache hit)
+169 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 set size:98990 disposed:false
+170 silly fetch manifest @img/sharp-libvips-linux-arm@1.2.4
+171 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm cache-miss
+172 http cache https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm 14ms (cache hit)
+173 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm set size:108881 disposed:false
+174 silly fetch manifest @img/sharp-libvips-linux-arm64@1.2.4
+175 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 cache-miss
+176 http cache https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 9ms (cache hit)
+177 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 set size:104016 disposed:false
+178 silly fetch manifest @img/sharp-libvips-linux-ppc64@1.2.4
+179 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 cache-miss
+180 http cache https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 10ms (cache hit)
+181 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 set size:89039 disposed:false
+182 silly fetch manifest @img/sharp-libvips-linux-riscv64@1.2.4
+183 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 cache-miss
+184 http cache https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 15ms (cache hit)
+185 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 set size:75432 disposed:false
+186 silly fetch manifest @img/sharp-libvips-linux-s390x@1.2.4
+187 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x cache-miss
+188 http cache https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x 12ms (cache hit)
+189 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x set size:97987 disposed:false
+190 silly fetch manifest @img/sharp-libvips-linux-x64@1.2.4
+191 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 cache-miss
+192 http cache https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 20ms (cache hit)
+193 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 set size:102590 disposed:false
+194 silly fetch manifest @img/sharp-libvips-linuxmusl-arm64@1.2.4
+195 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 cache-miss
+196 http cache https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 9ms (cache hit)
+197 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 set size:103413 disposed:false
+198 silly fetch manifest @img/sharp-libvips-linuxmusl-x64@1.2.4
+199 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 cache-miss
+200 http cache https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 8ms (cache hit)
+201 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 set size:100144 disposed:false
+202 silly fetch manifest @img/sharp-linux-arm@0.34.5
+203 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm cache-miss
+204 http cache https://registry.npmjs.org/@img%2fsharp-linux-arm 19ms (cache hit)
+205 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm set size:118346 disposed:false
+206 silly fetch manifest @img/sharp-linux-arm64@0.34.5
+207 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 cache-miss
+208 http cache https://registry.npmjs.org/@img%2fsharp-linux-arm64 14ms (cache hit)
+209 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 set size:119299 disposed:false
+210 silly fetch manifest @img/sharp-linux-ppc64@0.34.5
+211 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-ppc64 cache-miss
+212 http cache https://registry.npmjs.org/@img%2fsharp-linux-ppc64 6ms (cache hit)
+213 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-ppc64 set size:83876 disposed:false
+214 silly fetch manifest @img/sharp-linux-riscv64@0.34.5
+215 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-riscv64 cache-miss
+216 http cache https://registry.npmjs.org/@img%2fsharp-linux-riscv64 7ms (cache hit)
+217 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-riscv64 set size:61574 disposed:false
+218 silly fetch manifest @img/sharp-linux-s390x@0.34.5
+219 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-s390x cache-miss
+220 http cache https://registry.npmjs.org/@img%2fsharp-linux-s390x 12ms (cache hit)
+221 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-s390x set size:117141 disposed:false
+222 silly fetch manifest @img/sharp-linux-x64@0.34.5
+223 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 cache-miss
+224 http cache https://registry.npmjs.org/@img%2fsharp-linux-x64 12ms (cache hit)
+225 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 set size:117788 disposed:false
+226 silly fetch manifest @img/sharp-linuxmusl-arm64@0.34.5
+227 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 cache-miss
+228 http cache https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 17ms (cache hit)
+229 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 set size:121114 disposed:false
+230 silly fetch manifest @img/sharp-linuxmusl-x64@0.34.5
+231 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 cache-miss
+232 http cache https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 7ms (cache hit)
+233 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 set size:119600 disposed:false
+234 silly fetch manifest @img/sharp-wasm32@0.34.5
+235 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 cache-miss
+236 http cache https://registry.npmjs.org/@img%2fsharp-wasm32 9ms (cache hit)
+237 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 set size:114452 disposed:false
+238 silly fetch manifest @img/sharp-win32-arm64@0.34.5
+239 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-arm64 cache-miss
+240 http cache https://registry.npmjs.org/@img%2fsharp-win32-arm64 9ms (cache hit)
+241 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-arm64 set size:78754 disposed:false
+242 silly fetch manifest @img/sharp-win32-ia32@0.34.5
+243 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-ia32 cache-miss
+244 http cache https://registry.npmjs.org/@img%2fsharp-win32-ia32 7ms (cache hit)
+245 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-ia32 set size:119748 disposed:false
+246 silly placeDep ROOT @img/sharp-darwin-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+247 silly placeDep ROOT @img/sharp-darwin-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+248 silly placeDep ROOT @img/sharp-libvips-darwin-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+249 silly placeDep ROOT @img/sharp-libvips-darwin-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+250 silly placeDep ROOT @img/sharp-libvips-linux-arm@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+251 silly placeDep ROOT @img/sharp-libvips-linux-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+252 silly placeDep ROOT @img/sharp-libvips-linux-ppc64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+253 silly placeDep ROOT @img/sharp-libvips-linux-riscv64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+254 silly placeDep ROOT @img/sharp-libvips-linux-s390x@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+255 silly placeDep ROOT @img/sharp-libvips-linux-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+256 silly placeDep ROOT @img/sharp-libvips-linuxmusl-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+257 silly placeDep ROOT @img/sharp-libvips-linuxmusl-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+258 silly placeDep ROOT @img/sharp-linux-arm@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+259 silly placeDep ROOT @img/sharp-linux-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+260 silly placeDep ROOT @img/sharp-linux-ppc64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+261 silly placeDep ROOT @img/sharp-linux-riscv64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+262 silly placeDep ROOT @img/sharp-linux-s390x@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+263 silly placeDep ROOT @img/sharp-linux-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+264 silly placeDep ROOT @img/sharp-linuxmusl-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+265 silly placeDep ROOT @img/sharp-linuxmusl-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+266 silly placeDep ROOT @img/sharp-wasm32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+267 silly placeDep ROOT @img/sharp-win32-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+268 silly placeDep ROOT @img/sharp-win32-ia32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+269 silly fetch manifest @unrs/resolver-binding-darwin-arm64@1.13.0
+270 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-arm64 cache-miss
+271 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-arm64 9ms (cache hit)
+272 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-arm64 set size:65566 disposed:false
+273 silly fetch manifest @unrs/resolver-binding-android-arm64@1.13.0
+274 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm64 cache-miss
+275 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm64 5ms (cache hit)
+276 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm64 set size:19514 disposed:false
+277 silly fetch manifest @unrs/resolver-binding-win32-arm64-msvc@1.13.0
+278 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-win32-arm64-msvc cache-miss
+279 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-win32-arm64-msvc 10ms (cache hit)
+280 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-win32-arm64-msvc set size:66530 disposed:false
+281 silly fetch manifest @unrs/resolver-binding-linux-arm64-gnu@1.13.0
+282 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-gnu cache-miss
+283 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-gnu 7ms (cache hit)
+284 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-gnu set size:66974 disposed:false
+285 silly fetch manifest @unrs/resolver-binding-linux-arm64-musl@1.13.0
+286 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-musl cache-miss
+287 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-musl 8ms (cache hit)
+288 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm64-musl set size:67191 disposed:false
+289 silly fetch manifest @unrs/resolver-binding-openharmony-arm64@1.13.0
+290 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-openharmony-arm64 cache-miss
+291 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-openharmony-arm64 7ms (cache hit)
+292 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-openharmony-arm64 set size:9280 disposed:false
+293 silly fetch manifest @unrs/resolver-binding-android-arm-eabi@1.13.0
+294 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm-eabi cache-miss
+295 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm-eabi 6ms (cache hit)
+296 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-android-arm-eabi set size:19716 disposed:false
+297 silly fetch manifest @unrs/resolver-binding-linux-arm-gnueabihf@1.13.0
+298 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-gnueabihf cache-miss
+299 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-gnueabihf 9ms (cache hit)
+300 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-gnueabihf set size:67215 disposed:false
+301 silly fetch manifest @unrs/resolver-binding-linux-arm-musleabihf@1.13.0
+302 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-musleabihf cache-miss
+303 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-musleabihf 10ms (cache hit)
+304 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-arm-musleabihf set size:67476 disposed:false
+305 silly fetch manifest @unrs/resolver-binding-win32-ia32-msvc@1.13.0
+306 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-win32-ia32-msvc cache-miss
+307 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-win32-ia32-msvc 6ms (cache hit)
+308 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-win32-ia32-msvc set size:66226 disposed:false
+309 silly fetch manifest @unrs/resolver-binding-linux-loong64-gnu@1.13.0
+310 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-loong64-gnu cache-miss
+311 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-loong64-gnu 11ms (cache hit)
+312 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-loong64-gnu set size:6051 disposed:false
+313 silly fetch manifest @unrs/resolver-binding-linux-loong64-musl@1.13.0
+314 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-loong64-musl cache-miss
+315 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-loong64-musl 8ms (cache hit)
+316 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-loong64-musl set size:6074 disposed:false
+317 silly fetch manifest @unrs/resolver-binding-linux-ppc64-gnu@1.13.0
+318 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-ppc64-gnu cache-miss
+319 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-ppc64-gnu 25ms (cache hit)
+320 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-ppc64-gnu set size:66984 disposed:false
+321 silly fetch manifest @unrs/resolver-binding-linux-riscv64-gnu@1.13.0
+322 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-gnu cache-miss
+323 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-gnu 7ms (cache hit)
+324 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-gnu set size:58330 disposed:false
+325 silly fetch manifest @unrs/resolver-binding-linux-riscv64-musl@1.13.0
+326 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-musl cache-miss
+327 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-musl 7ms (cache hit)
+328 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-riscv64-musl set size:47659 disposed:false
+329 silly fetch manifest @unrs/resolver-binding-linux-s390x-gnu@1.13.0
+330 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-s390x-gnu cache-miss
+331 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-s390x-gnu 7ms (cache hit)
+332 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-s390x-gnu set size:66975 disposed:false
+333 silly fetch manifest @unrs/resolver-binding-darwin-x64@1.13.0
+334 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-x64 cache-miss
+335 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-x64 12ms (cache hit)
+336 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-darwin-x64 set size:64967 disposed:false
+337 silly fetch manifest @unrs/resolver-binding-freebsd-x64@1.13.0
+338 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-freebsd-x64 cache-miss
+339 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-freebsd-x64 6ms (cache hit)
+340 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-freebsd-x64 set size:65270 disposed:false
+341 silly fetch manifest @unrs/resolver-binding-linux-x64-gnu@1.13.0
+342 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-gnu cache-miss
+343 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-gnu 6ms (cache hit)
+344 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-gnu set size:66381 disposed:false
+345 silly fetch manifest @unrs/resolver-binding-linux-x64-musl@1.13.0
+346 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-musl cache-miss
+347 http cache https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-musl 8ms (cache hit)
+348 silly packumentCache full:https://registry.npmjs.org/@unrs%2fresolver-binding-linux-x64-musl set size:66602 disposed:false
+349 silly placeDep ROOT @unrs/resolver-binding-android-arm-eabi@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+350 silly placeDep ROOT @unrs/resolver-binding-android-arm64@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+351 silly placeDep ROOT @unrs/resolver-binding-darwin-arm64@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+352 silly placeDep ROOT @unrs/resolver-binding-darwin-x64@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+353 silly placeDep ROOT @unrs/resolver-binding-freebsd-x64@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+354 silly placeDep ROOT @unrs/resolver-binding-linux-arm-gnueabihf@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+355 silly placeDep ROOT @unrs/resolver-binding-linux-arm-musleabihf@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+356 silly placeDep ROOT @unrs/resolver-binding-linux-arm64-gnu@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+357 silly placeDep ROOT @unrs/resolver-binding-linux-arm64-musl@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+358 silly placeDep ROOT @unrs/resolver-binding-linux-loong64-gnu@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+359 silly placeDep ROOT @unrs/resolver-binding-linux-loong64-musl@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+360 silly placeDep ROOT @unrs/resolver-binding-linux-ppc64-gnu@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+361 silly placeDep ROOT @unrs/resolver-binding-linux-riscv64-gnu@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+362 silly placeDep ROOT @unrs/resolver-binding-linux-riscv64-musl@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+363 silly placeDep ROOT @unrs/resolver-binding-linux-s390x-gnu@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+364 silly placeDep ROOT @unrs/resolver-binding-linux-x64-gnu@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+365 silly placeDep ROOT @unrs/resolver-binding-linux-x64-musl@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+366 silly placeDep ROOT @unrs/resolver-binding-openharmony-arm64@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+367 silly placeDep ROOT @unrs/resolver-binding-win32-arm64-msvc@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+368 silly placeDep ROOT @unrs/resolver-binding-win32-ia32-msvc@1.13.0 OK for: unrs-resolver@1.13.0 want: 1.13.0
+369 silly reify mark retired [
+369 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\acorn',
+369 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\acorn',
+369 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\acorn.cmd',
+369 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\acorn.ps1'
+369 silly reify ]
+370 silly reify mark retired [
+370 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint',
+370 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\eslint',
+370 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\eslint.cmd',
+370 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\eslint.ps1'
+370 silly reify ]
+371 silly reify mark retired [
+371 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\semver',
+371 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\.bin\\semver',
+371 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\.bin\\semver.cmd',
+371 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\.bin\\semver.ps1'
+371 silly reify ]
+372 silly reify mark retired [
+372 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\semver',
+372 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\semver',
+372 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\semver.cmd',
+372 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\semver.ps1'
+372 silly reify ]
+373 silly reify mark retired [
+373 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\jiti',
+373 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\jiti',
+373 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\jiti.cmd',
+373 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\jiti.ps1'
+373 silly reify ]
+374 silly reify mark retired [
+374 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\js-yaml',
+374 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\js-yaml',
+374 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\js-yaml.cmd',
+374 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\js-yaml.ps1'
+374 silly reify ]
+375 silly reify mark retired [
+375 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\json5',
+375 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\json5',
+375 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\json5.cmd',
+375 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\json5.ps1'
+375 silly reify ]
+376 silly reify mark retired [
+376 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\loose-envify',
+376 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\loose-envify',
+376 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\loose-envify.cmd',
+376 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\loose-envify.ps1'
+376 silly reify ]
+377 silly reify mark retired [
+377 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\next',
+377 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\next',
+377 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\next.cmd',
+377 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\next.ps1'
+377 silly reify ]
+378 silly reify mark retired [
+378 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\napi-postinstall',
+378 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-patch',
+378 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-patch.cmd',
+378 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-patch.ps1',
+378 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-postinstall',
+378 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-postinstall.cmd',
+378 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-postinstall.ps1'
+378 silly reify ]
+379 silly reify mark retired [
+379 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\nanoid',
+379 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\nanoid',
+379 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\nanoid.cmd',
+379 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\nanoid.ps1'
+379 silly reify ]
+380 silly reify mark retired [
+380 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\semver',
+380 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\.bin\\semver',
+380 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\.bin\\semver.cmd',
+380 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\.bin\\semver.ps1'
+380 silly reify ]
+381 silly reify mark retired [
+381 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\resolve',
+381 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\resolve',
+381 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\resolve.cmd',
+381 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\resolve.ps1'
+381 silly reify ]
+382 silly reify mark retired [
+382 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\semver',
+382 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\semver',
+382 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\semver.cmd',
+382 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\semver.ps1'
+382 silly reify ]
+383 silly reify mark retired [
+383 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\typescript',
+383 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsc',
+383 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsc.cmd',
+383 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsc.ps1',
+383 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsserver',
+383 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsserver.cmd',
+383 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsserver.ps1'
+383 silly reify ]
+384 silly reify mark retired [
+384 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\which',
+384 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\node-which',
+384 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\node-which.cmd',
+384 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\node-which.ps1'
+384 silly reify ]
+385 silly reify moves {
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\acorn': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.acorn-1BIwtIDR',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\acorn': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.acorn-6m7EWhvD',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\acorn.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.acorn.cmd-fDmAPKu6',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\acorn.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.acorn.ps1-17rNwDPL',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.eslint-cWw5a4af',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\eslint': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.eslint-KqD5zRlp',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\eslint.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.eslint.cmd-KjKowgJz',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\eslint.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.eslint.ps1-M2qdJqmW',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\semver': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\.semver-sbj6xmoQ',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\.bin\\semver': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\.bin\\.semver-ckTDt02C',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\.bin\\semver.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\.bin\\.semver.cmd-RQG9qwQJ',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\.bin\\semver.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-import\\node_modules\\.bin\\.semver.ps1-YEAfjjiT',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\semver': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\.semver-bCSTWaXQ',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\semver': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\.semver-AmKlWrME',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\semver.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\.semver.cmd-e1WHE1AI',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\semver.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\eslint-plugin-react\\node_modules\\.bin\\.semver.ps1-X3aY2yQa',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\jiti': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.jiti-mLlSLkAv',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\jiti': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.jiti-agzUr3MV',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\jiti.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.jiti.cmd-ABsZRXyW',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\jiti.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.jiti.ps1-0RaUMVaI',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\js-yaml': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.js-yaml-s4N7RJM1',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\js-yaml': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.js-yaml-UTohHtRx',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\js-yaml.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.js-yaml.cmd-pELu9X1g',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\js-yaml.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.js-yaml.ps1-TNWhGmjb',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\json5': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.json5-G4YnGDfw',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\json5': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.json5-1ctrAbfb',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\json5.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.json5.cmd-rr8O8FGW',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\json5.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.json5.ps1-QRAaDYBW',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\loose-envify': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.loose-envify-qO8VMB1l',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\loose-envify': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.loose-envify-NvOEfThP',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\loose-envify.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.loose-envify.cmd-lixsppYa',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\loose-envify.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.loose-envify.ps1-OiB0eIoC',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\next': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.next-jHghz2XI',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\next': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.next-wSInUxhk',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\next.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.next.cmd-fY57R5JS',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\next.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.next.ps1-j4TB3EUf',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\napi-postinstall': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.napi-postinstall-RUfim8PE',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-patch': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.napi-patch-h8o05EZf',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-patch.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.napi-patch.cmd-4GOFTCQw',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-patch.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.napi-patch.ps1-BHTVT7pP',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-postinstall': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.napi-postinstall-f15tgRzM',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-postinstall.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.napi-postinstall.cmd-IQrapyyL',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\napi-postinstall.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.napi-postinstall.ps1-cCZD39Wv',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\nanoid': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.nanoid-bt9y0USB',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\nanoid': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.nanoid-URuXnvwB',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\nanoid.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.nanoid.cmd-i0yMDAP6',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\nanoid.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.nanoid.ps1-xgUQuOjP',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\semver': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\.semver-smXJNGp9',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\.bin\\semver': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\.bin\\.semver-RjMOO4ce',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\.bin\\semver.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\.bin\\.semver.cmd-jyMVaDZv',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\.bin\\semver.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\node-exports-info\\node_modules\\.bin\\.semver.ps1-Y91oDRkQ',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\resolve': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.resolve-Wl3dZS3A',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\resolve': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.resolve-u7Ewzz33',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\resolve.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.resolve.cmd-AB25GwhF',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\resolve.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.resolve.ps1-wudVxkIT',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\semver': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.semver-SqpdNEE0',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\semver': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.semver-QNqRZG1S',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\semver.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.semver.cmd-Empw89tb',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\semver.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.semver.ps1-SgPxSuAx',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\typescript': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.typescript-2Y90sCCI',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsc': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.tsc-EhOxBtAy',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsc.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.tsc.cmd-BCeZDPla',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsc.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.tsc.ps1-dB7i7WNG',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsserver': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.tsserver-xsSuZ5ro',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsserver.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.tsserver.cmd-bsliO63J',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\tsserver.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.tsserver.ps1-z93fECk3',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\which': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.which-HzFodf0M',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\node-which': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.node-which-lbqGuQ7O',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\node-which.cmd': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.node-which.cmd-TW5ZTRpV',
+385 silly reify   'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\node-which.ps1': 'F:\\kerja\\ngoding\\test-kerja\\belajarPas\\node_modules\\.bin\\.node-which.ps1-h3NBe5Ra'
+385 silly reify }
+386 silly audit bulk request {
+386 silly audit   acorn: [ '8.19.2' ],
+386 silly audit   ajv: [ '6.15.0' ],
+386 silly audit   'acorn-jsx': [ '5.3.2' ],
+386 silly audit   'ansi-styles': [ '4.3.0' ],
+386 silly audit   argparse: [ '2.0.1' ],
+386 silly audit   'aria-query': [ '5.3.2' ],
+386 silly audit   'array-buffer-byte-length': [ '1.0.2' ],
+386 silly audit   'array-includes': [ '3.2.1' ],
+386 silly audit   'array.prototype.findlast': [ '1.2.5' ],
+386 silly audit   'array.prototype.findlastindex': [ '1.2.6' ],
+386 silly audit   'array.prototype.flat': [ '1.3.3' ],
+386 silly audit   'array.prototype.flatmap': [ '1.3.3' ],
+386 silly audit   'array.prototype.tosorted': [ '1.1.4' ],
+386 silly audit   'arraybuffer.prototype.slice': [ '1.0.4' ],
+386 silly audit   'ast-types-flow': [ '0.0.8' ],
+386 silly audit   'async-function': [ '1.0.0' ],
+386 silly audit   'available-typed-arrays': [ '1.0.7' ],
+386 silly audit   'axe-core': [ '4.14.1' ],
+386 silly audit   'axobject-query': [ '4.1.0' ],
+386 silly audit   'balanced-match': [ '1.0.2', '4.0.4' ],
+386 silly audit   'brace-expansion': [ '1.1.22', '5.1.6' ],
+386 silly audit   braces: [ '3.0.3' ],
+386 silly audit   'call-bind': [ '1.0.9' ],
+386 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+386 silly audit   'call-bound': [ '1.0.4' ],
+386 silly audit   'caniuse-lite': [ '1.0.30001835' ],
+386 silly audit   callsites: [ '3.1.0' ],
+386 silly audit   chalk: [ '4.1.2' ],
+386 silly audit   'client-only': [ '0.0.1' ],
+386 silly audit   'color-convert': [ '2.0.1' ],
+386 silly audit   'color-name': [ '1.1.4' ],
+386 silly audit   'concat-map': [ '0.0.1' ],
+386 silly audit   'cross-spawn': [ '7.1.2' ],
+386 silly audit   csstype: [ '3.2.4' ],
+386 silly audit   'damerau-levenshtein': [ '1.0.8' ],
+386 silly audit   'data-view-buffer': [ '1.0.2' ],
+386 silly audit   'data-view-byte-length': [ '1.0.2' ],
+386 silly audit   'data-view-byte-offset': [ '1.0.1' ],
+386 silly audit   debug: [ '4.4.3', '3.2.7' ],
+386 silly audit   'deep-is': [ '0.1.4' ],
+386 silly audit   'define-data-property': [ '1.1.4' ],
+386 silly audit   'define-properties': [ '1.2.1' ],
+386 silly audit   'detect-libc': [ '2.1.2' ],
+386 silly audit   doctrine: [ '2.1.0' ],
+386 silly audit   'dunder-proto': [ '1.0.1' ],
+386 silly audit   'emoji-regex': [ '9.2.2' ],
+386 silly audit   'enhanced-resolve': [ '5.27.3' ],
+386 silly audit   'es-abstract': [ '1.24.2' ],
+386 silly audit   'es-abstract-get': [ '1.0.0' ],
+386 silly audit   'es-define-property': [ '1.0.1' ],
+386 silly audit   'es-errors': [ '1.3.0' ],
+386 silly audit   'es-object-atoms': [ '1.1.2' ],
+386 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+386 silly audit   'es-iterator-helpers': [ '1.4.0' ],
+386 silly audit   'es-shim-unscopables': [ '1.1.0' ],
+386 silly audit   'es-to-primitive': [ '1.3.4' ],
+386 silly audit   'escape-string-regexp': [ '4.0.0' ],
+386 silly audit   eslint: [ '9.39.5' ],
+386 silly audit   'eslint-config-next': [ '15.5.9' ],
+386 silly audit   'eslint-import-resolver-node': [ '0.3.10' ],
+386 silly audit   'eslint-import-resolver-typescript': [ '3.10.1' ],
+386 silly audit   'eslint-module-utils': [ '2.14.0' ],
+386 silly audit   'eslint-plugin-import': [ '2.32.0' ],
+386 silly audit   semver: [ '6.3.2', '7.8.6' ],
+386 silly audit   'eslint-plugin-jsx-a11y': [ '6.10.2' ],
+386 silly audit   'eslint-plugin-react': [ '7.37.5' ],
+386 silly audit   'eslint-plugin-react-hooks': [ '5.2.0' ],
+386 silly audit   'eslint-scope': [ '8.4.0' ],
+386 silly audit   'eslint-visitor-keys': [ '4.2.1', '3.4.3', '5.0.1' ],
+386 silly audit   espree: [ '10.4.0' ],
+386 silly audit   esquery: [ '1.7.0' ],
+386 silly audit   esrecurse: [ '4.3.0' ],
+386 silly audit   estraverse: [ '5.3.0' ],
+386 silly audit   esutils: [ '2.0.3' ],
+386 silly audit   'fast-deep-equal': [ '3.1.3' ],
+386 silly audit   'fast-glob': [ '3.3.1' ],
+386 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+386 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+386 silly audit   'fast-levenshtein': [ '2.0.6' ],
+386 silly audit   fastq: [ '1.20.5' ],
+386 silly audit   'file-entry-cache': [ '8.0.0' ],
+386 silly audit   'fill-range': [ '7.1.1' ],
+386 silly audit   'find-up': [ '5.0.0' ],
+386 silly audit   'flat-cache': [ '4.0.1' ],
+386 silly audit   flatted: [ '3.6.1' ],
+386 silly audit   'for-each': [ '0.3.5' ],
+386 silly audit   'function-bind': [ '1.1.2' ],
+386 silly audit   'function.prototype.name': [ '1.2.0' ],
+386 silly audit   'functions-have-names': [ '1.2.3' ],
+386 silly audit   'generator-function': [ '2.0.1' ],
+386 silly audit   'get-intrinsic': [ '1.3.0' ],
+386 silly audit   'get-proto': [ '1.0.1' ],
+386 silly audit   'get-symbol-description': [ '1.1.0' ],
+386 silly audit   'get-tsconfig': [ '4.14.8' ],
+386 silly audit   globals: [ '14.0.0' ],
+386 silly audit   globalthis: [ '1.0.4' ],
+386 silly audit   gopd: [ '1.2.0' ],
+386 silly audit   'graceful-fs': [ '4.2.12' ],
+386 silly audit   'has-bigints': [ '1.1.0' ],
+386 silly audit   'has-flag': [ '4.0.0' ],
+386 silly audit   'has-property-descriptors': [ '1.0.2' ],
+386 silly audit   'has-proto': [ '1.2.0' ],
+386 silly audit   'has-tostringtag': [ '1.0.2' ],
+386 silly audit   'has-symbols': [ '1.1.0' ],
+386 silly audit   hasown: [ '2.0.4' ],
+386 silly audit   ignore: [ '5.3.2', '7.0.18' ],
+386 silly audit   'import-fresh': [ '3.3.1' ],
+386 silly audit   imurmurhash: [ '0.1.4' ],
+386 silly audit   'internal-slot': [ '1.1.0' ],
+386 silly audit   'is-array-buffer': [ '3.0.5' ],
+386 silly audit   'is-async-function': [ '2.1.1' ],
+386 silly audit   'is-bigint': [ '1.1.0' ],
+386 silly audit   'is-boolean-object': [ '1.2.2' ],
+386 silly audit   'is-bun-module': [ '2.0.0' ],
+386 silly audit   'is-callable': [ '1.2.7' ],
+386 silly audit   'is-core-module': [ '2.19.0' ],
+386 silly audit   'is-data-view': [ '1.0.3' ],
+386 silly audit   'is-date-object': [ '1.1.0' ],
+386 silly audit   'is-document.all': [ '1.0.0' ],
+386 silly audit   'is-extglob': [ '2.1.1' ],
+386 silly audit   'is-finalizationregistry': [ '1.1.1' ],
+386 silly audit   'is-generator-function': [ '1.1.2' ],
+386 silly audit   'is-glob': [ '4.0.3' ],
+386 silly audit   'is-map': [ '2.0.3' ],
+386 silly audit   'is-negative-zero': [ '2.0.3' ],
+386 silly audit   'is-number': [ '7.0.0' ],
+386 silly audit   'is-number-object': [ '1.1.1' ],
+386 silly audit   'is-regex': [ '1.2.1' ],
+386 silly audit   'is-set': [ '2.0.3' ],
+386 silly audit   'is-shared-array-buffer': [ '1.0.4' ],
+386 silly audit   'is-string': [ '1.1.1' ],
+386 silly audit   'is-symbol': [ '1.1.1' ],
+386 silly audit   'is-typed-array': [ '1.1.15' ],
+386 silly audit   'is-weakmap': [ '2.0.2' ],
+386 silly audit   'is-weakref': [ '1.1.1' ],
+386 silly audit   'is-weakset': [ '2.0.4' ],
+386 silly audit   isarray: [ '2.0.5' ],
+386 silly audit   isexe: [ '2.0.0' ],
+386 silly audit   'iterator.prototype': [ '1.1.5' ],
+386 silly audit   jiti: [ '2.7.0' ],
+386 silly audit   'js-tokens': [ '4.0.0' ],
+386 silly audit   'js-yaml': [ '4.3.3' ],
+386 silly audit   'json-buffer': [ '3.0.1' ],
+386 silly audit   'json-schema-traverse': [ '0.4.1' ],
+386 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+386 silly audit   json5: [ '1.0.2' ],
+386 silly audit   'jsx-ast-utils': [ '3.3.5' ],
+386 silly audit   keyv: [ '4.5.4' ],
+386 silly audit   'language-subtag-registry': [ '0.3.23' ],
+386 silly audit   'language-tags': [ '1.0.9' ],
+386 silly audit   levn: [ '0.4.1' ],
+386 silly audit   lightningcss: [ '1.30.2' ],
+386 silly audit   'lightningcss-win32-x64-msvc': [ '1.30.2' ],
+386 silly audit   'locate-path': [ '6.0.0' ],
+386 silly audit   'lodash.merge': [ '4.6.2' ],
+386 silly audit   'loose-envify': [ '1.4.0' ],
+386 silly audit   'magic-string': [ '0.30.21' ],
+386 silly audit   'math-intrinsics': [ '1.1.0' ],
+386 silly audit   merge2: [ '1.4.1' ],
+386 silly audit   micromatch: [ '4.0.8' ],
+386 silly audit   minimatch: [ '3.1.5', '11.0.21' ],
+386 silly audit   minimist: [ '1.2.8' ],
+386 silly audit   ms: [ '2.1.3' ],
+386 silly audit   nanoid: [ '3.3.20' ],
+386 silly audit   'napi-postinstall': [ '0.3.8' ],
+386 silly audit   'natural-compare': [ '1.4.0' ],
+386 silly audit   'node-exports-info': [ '1.6.2' ],
+386 silly audit   'object-assign': [ '4.1.1' ],
+386 silly audit   next: [ '15.5.9' ],
+386 silly audit   postcss: [ '8.4.31', '8.5.35' ],
+386 silly audit   'object-inspect': [ '1.14.0' ],
+386 silly audit   'object-keys': [ '1.1.1' ],
+386 silly audit   'object.assign': [ '4.1.7' ],
+386 silly audit   'object.entries': [ '1.1.9' ],
+386 silly audit   'object.fromentries': [ '2.0.8' ],
+386 silly audit   'object.groupby': [ '1.0.3' ],
+386 silly audit   'object.values': [ '1.2.1' ],
+386 silly audit   optionator: [ '0.9.4' ],
+386 silly audit   'own-keys': [ '1.0.2' ],
+386 silly audit   'p-limit': [ '3.1.0' ],
+386 silly audit   'p-locate': [ '5.0.0' ],
+386 silly audit   'parent-module': [ '1.0.1' ],
+386 silly audit   'path-exists': [ '4.0.0' ],
+386 silly audit   'path-parse': [ '1.0.7' ],
+386 silly audit   'path-key': [ '3.1.1' ],
+386 silly audit   picocolors: [ '1.1.1' ],
+386 silly audit   picomatch: [ '2.3.2', '4.0.7' ],
+386 silly audit   'possible-typed-array-names': [ '1.1.0' ],
+386 silly audit   'prelude-ls': [ '1.2.1' ],
+386 silly audit   'prop-types': [ '15.8.1' ],
+386 silly audit   punycode: [ '2.3.1' ],
+386 silly audit   'queue-microtask': [ '1.2.3' ],
+386 silly audit   react: [ '19.1.1' ],
+386 silly audit   'react-dom': [ '19.1.1' ],
+386 silly audit   'react-is': [ '16.13.1' ],
+386 silly audit   'reflect.getprototypeof': [ '1.0.10' ],
+386 silly audit   'regexp.prototype.flags': [ '1.5.4' ],
+386 silly audit   'resolve-from': [ '4.0.0' ],
+386 silly audit   resolve: [ '2.0.0-next.7' ],
+386 silly audit   'resolve-pkg-maps': [ '1.0.0' ],
+386 silly audit   reusify: [ '1.1.0' ],
+386 silly audit   'run-parallel': [ '1.2.0' ],
+386 silly audit   'safe-array-concat': [ '1.1.4' ],
+386 silly audit   'safe-push-apply': [ '1.0.0' ],
+386 silly audit   'safe-regex-test': [ '1.1.0' ],
+386 silly audit   scheduler: [ '0.26.0' ],
+386 silly audit   'set-function-length': [ '1.2.2' ],
+386 silly audit   'set-proto': [ '1.0.0' ],
+386 silly audit   'set-function-name': [ '2.0.2' ],
+386 silly audit   'shebang-command': [ '2.0.0' ],
+386 silly audit   sharp: [ '0.34.5' ],
+386 silly audit   'shebang-regex': [ '3.0.0' ],
+386 silly audit   'side-channel': [ '1.1.1' ],
+386 silly audit   'side-channel-list': [ '1.0.1' ],
+386 silly audit   'side-channel-map': [ '1.0.1' ],
+386 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+386 silly audit   'source-map-js': [ '1.3.0' ],
+386 silly audit   'stable-hash': [ '0.0.5' ],
+386 silly audit   'stop-iteration-iterator': [ '1.1.0' ],
+386 silly audit   'string.prototype.matchall': [ '4.1.0' ],
+386 silly audit   'string.prototype.includes': [ '2.0.1' ],
+386 silly audit   'string.prototype.trim': [ '1.2.11' ],
+386 silly audit   'string.prototype.repeat': [ '1.0.0' ],
+386 silly audit   'string.prototype.trimend': [ '1.0.10' ],
+386 silly audit   'string.prototype.trimstart': [ '1.0.8' ],
+386 silly audit   'strip-bom': [ '3.0.0' ],
+386 silly audit   'strip-json-comments': [ '3.1.1' ],
+386 silly audit   'supports-color': [ '7.2.0' ],
+386 silly audit   'styled-jsx': [ '5.1.6' ],
+386 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+386 silly audit   tailwindcss: [ '4.1.18' ],
+386 silly audit   tapable: [ '2.3.6' ],
+386 silly audit   tinyglobby: [ '0.2.17' ],
+386 silly audit   fdir: [ '6.5.0' ],
+386 silly audit   'ts-api-utils': [ '2.5.0' ],
+386 silly audit   'to-regex-range': [ '5.0.1' ],
+386 silly audit   'tsconfig-paths': [ '3.15.0' ],
+386 silly audit   tslib: [ '2.9.1' ],
+386 silly audit   'type-check': [ '0.4.0' ],
+386 silly audit   'typed-array-buffer': [ '1.0.3' ],
+386 silly audit   'typed-array-byte-length': [ '1.0.3' ],
+386 silly audit   'typed-array-byte-offset': [ '1.0.5' ],
+386 silly audit   'typed-array-length': [ '1.0.8' ],
+386 silly audit   typescript: [ '5.9.3' ],
+386 silly audit   'unbox-primitive': [ '1.1.0' ],
+386 silly audit   'undici-types': [ '6.21.0' ],
+386 silly audit   'unrs-resolver': [ '1.13.0' ],
+386 silly audit   'uri-js': [ '4.4.1' ],
+386 silly audit   which: [ '2.0.2' ],
+386 silly audit   'which-boxed-primitive': [ '1.1.1' ],
+386 silly audit   'which-builtin-type': [ '1.2.1' ],
+386 silly audit   'which-collection': [ '1.0.2' ],
+386 silly audit   'which-typed-array': [ '1.1.24' ],
+386 silly audit   'word-wrap': [ '1.2.5' ],
+386 silly audit   'yocto-queue': [ '0.1.0' ],
+386 silly audit   '@alloc/quick-lru': [ '5.3.0' ],
+386 silly audit   '@emnapi/runtime': [ '1.11.3' ],
+386 silly audit   '@eslint/config-array': [ '0.21.2' ],
+386 silly audit   '@eslint/config-helpers': [ '0.4.2' ],
+386 silly audit   '@eslint/core': [ '0.17.0' ],
+386 silly audit   '@eslint/eslintrc': [ '3.3.7' ],
+386 silly audit   '@eslint/js': [ '9.39.5' ],
+386 silly audit   '@eslint/object-schema': [ '2.1.7' ],
+386 silly audit   '@eslint/plugin-kit': [ '0.4.1' ],
+386 silly audit   '@eslint-community/eslint-utils': [ '4.10.1' ],
+386 silly audit   '@eslint-community/regexpp': [ '4.12.4' ],
+386 silly audit   '@humanfs/core': [ '0.19.2' ],
+386 silly audit   '@humanfs/node': [ '0.16.8' ],
+386 silly audit   '@humanfs/types': [ '0.15.0' ],
+386 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+386 silly audit   '@humanwhocodes/retry': [ '0.4.3' ],
+386 silly audit   '@img/colour': [ '1.1.0' ],
+386 silly audit   '@img/sharp-win32-x64': [ '0.34.5' ],
+386 silly audit   '@isaacs/nonrecursive-glob-match': [ '1.1.9' ],
+386 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+386 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+386 silly audit   '@jridgewell/resolve-uri': [ '3.1.3' ],
+386 silly audit   '@jridgewell/sourcemap-codec': [ '1.6.0' ],
+386 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+386 silly audit   '@next/env': [ '15.5.9' ],
+386 silly audit   '@next/eslint-plugin-next': [ '15.5.9' ],
+386 silly audit   '@next/swc-win32-x64-msvc': [ '15.5.7' ],
+386 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+386 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+386 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+386 silly audit   '@nolyfill/is-core-module': [ '1.0.39' ],
+386 silly audit   '@rtsao/scc': [ '1.1.0' ],
+386 silly audit   '@swc/helpers': [ '0.5.15' ],
+386 silly audit   '@tailwindcss/node': [ '4.1.18' ],
+386 silly audit   '@rushstack/eslint-patch': [ '1.16.1' ],
+386 silly audit   '@tailwindcss/oxide': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-win32-x64-msvc': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/postcss': [ '4.1.18' ],
+386 silly audit   '@typescript-eslint/eslint-plugin': [ '8.77.0' ],
+386 silly audit   '@typescript-eslint/parser': [ '8.77.0' ],
+386 silly audit   '@typescript-eslint/project-service': [ '8.77.0' ],
+386 silly audit   '@typescript-eslint/scope-manager': [ '8.77.0' ],
+386 silly audit   '@typescript-eslint/tsconfig-utils': [ '8.77.0' ],
+386 silly audit   '@typescript-eslint/type-utils': [ '8.77.0' ],
+386 silly audit   '@typescript-eslint/types': [ '8.77.0' ],
+386 silly audit   '@typescript-eslint/typescript-estree': [ '8.77.0' ],
+386 silly audit   '@typescript-eslint/utils': [ '8.77.0' ],
+386 silly audit   '@typescript-eslint/visitor-keys': [ '8.77.0' ],
+386 silly audit   '@types/estree': [ '1.0.11' ],
+386 silly audit   '@types/json-schema': [ '7.0.15' ],
+386 silly audit   '@types/json5': [ '0.0.29' ],
+386 silly audit   '@types/node': [ '22.20.8' ],
+386 silly audit   '@types/react': [ '19.3.4' ],
+386 silly audit   '@types/react-dom': [ '19.3.0' ],
+386 silly audit   '@unrs/resolver-binding-win32-x64-msvc': [ '1.13.0' ],
+386 silly audit   '@tailwindcss/oxide-android-arm64': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-darwin-arm64': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-darwin-x64': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-freebsd-x64': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-linux-arm-gnueabihf': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-linux-arm64-gnu': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-linux-arm64-musl': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-linux-x64-gnu': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-linux-x64-musl': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-wasm32-wasi': [ '4.1.18' ],
+386 silly audit   '@tailwindcss/oxide-win32-arm64-msvc': [ '4.1.18' ],
+386 silly audit   'lightningcss-android-arm64': [ '1.30.2' ],
+386 silly audit   'lightningcss-darwin-arm64': [ '1.30.2' ],
+386 silly audit   'lightningcss-darwin-x64': [ '1.30.2' ],
+386 silly audit   'lightningcss-freebsd-x64': [ '1.30.2' ],
+386 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.30.2' ],
+386 silly audit   'lightningcss-linux-arm64-gnu': [ '1.30.2' ],
+386 silly audit   'lightningcss-linux-arm64-musl': [ '1.30.2' ],
+386 silly audit   'lightningcss-linux-x64-gnu': [ '1.30.2' ],
+386 silly audit   'lightningcss-linux-x64-musl': [ '1.30.2' ],
+386 silly audit   'lightningcss-win32-arm64-msvc': [ '1.30.2' ],
+386 silly audit   '@next/swc-darwin-arm64': [ '15.5.7' ],
+386 silly audit   '@next/swc-darwin-x64': [ '15.5.7' ],
+386 silly audit   '@next/swc-linux-arm64-gnu': [ '15.5.7' ],
+386 silly audit   '@next/swc-linux-arm64-musl': [ '15.5.7' ],
+386 silly audit   '@next/swc-linux-x64-gnu': [ '15.5.7' ],
+386 silly audit   '@next/swc-linux-x64-musl': [ '15.5.7' ],
+386 silly audit   '@next/swc-win32-arm64-msvc': [ '15.5.7' ],
+386 silly audit   '@img/sharp-darwin-arm64': [ '0.34.5' ],
+386 silly audit   '@img/sharp-darwin-x64': [ '0.34.5' ],
+386 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.2.4' ],
+386 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.2.4' ],
+386 silly audit   '@img/sharp-libvips-linux-arm': [ '1.2.4' ],
+386 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.2.4' ],
+386 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.2.4' ],
+386 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.2.4' ],
+386 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.2.4' ],
+386 silly audit   '@img/sharp-libvips-linux-x64': [ '1.2.4' ],
+386 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.2.4' ],
+386 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.2.4' ],
+386 silly audit   '@img/sharp-linux-arm': [ '0.34.5' ],
+386 silly audit   '@img/sharp-linux-arm64': [ '0.34.5' ],
+386 silly audit   '@img/sharp-linux-ppc64': [ '0.34.5' ],
+386 silly audit   '@img/sharp-linux-riscv64': [ '0.34.5' ],
+386 silly audit   '@img/sharp-linux-s390x': [ '0.34.5' ],
+386 silly audit   '@img/sharp-linux-x64': [ '0.34.5' ],
+386 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.34.5' ],
+386 silly audit   '@img/sharp-linuxmusl-x64': [ '0.34.5' ],
+386 silly audit   '@img/sharp-wasm32': [ '0.34.5' ],
+386 silly audit   '@img/sharp-win32-arm64': [ '0.34.5' ],
+386 silly audit   '@img/sharp-win32-ia32': [ '0.34.5' ],
+386 silly audit   '@unrs/resolver-binding-android-arm-eabi': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-android-arm64': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-darwin-arm64': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-darwin-x64': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-freebsd-x64': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-arm-gnueabihf': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-arm-musleabihf': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-arm64-gnu': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-arm64-musl': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-loong64-gnu': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-loong64-musl': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-ppc64-gnu': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-riscv64-gnu': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-riscv64-musl': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-s390x-gnu': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-x64-gnu': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-linux-x64-musl': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-openharmony-arm64': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-win32-arm64-msvc': [ '1.13.0' ],
+386 silly audit   '@unrs/resolver-binding-win32-ia32-msvc': [ '1.13.0' ]
+386 silly audit }
+387 silly packumentCache corgi:https://registry.npmjs.org/typescript cache-miss
+388 silly packumentCache corgi:https://registry.npmjs.org/semver cache-miss
+389 silly packumentCache corgi:https://registry.npmjs.org/which cache-miss
+390 silly packumentCache corgi:https://registry.npmjs.org/nanoid cache-miss
+391 silly packumentCache corgi:https://registry.npmjs.org/resolve cache-miss
+392 silly packumentCache corgi:https://registry.npmjs.org/napi-postinstall cache-miss
+393 silly packumentCache corgi:https://registry.npmjs.org/loose-envify cache-miss
+394 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+395 silly packumentCache corgi:https://registry.npmjs.org/json5 cache-miss
+396 silly packumentCache corgi:https://registry.npmjs.org/jiti cache-miss
+397 silly packumentCache corgi:https://registry.npmjs.org/js-yaml cache-miss
+398 silly packumentCache corgi:https://registry.npmjs.org/acorn cache-miss
+399 silly packumentCache corgi:https://registry.npmjs.org/semver cache-miss
+400 silly packumentCache corgi:https://registry.npmjs.org/eslint cache-miss
+401 silly packumentCache corgi:https://registry.npmjs.org/semver cache-miss
+402 silly packumentCache corgi:https://registry.npmjs.org/semver cache-miss
+403 http cache https://registry.npmjs.org/next 438ms (cache hit)
+404 silly packumentCache corgi:https://registry.npmjs.org/next set size:25855785 disposed:false
+405 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1950ms
+406 silly audit report {
+406 silly audit report   next: [
+406 silly audit report     {
+406 silly audit report       id: 1117931,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-8h8q-6873-q5fj',
+406 silly audit report       title: 'Next.js Vulnerable to Denial of Service with Server Components',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118942,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-3g8h-86w9-wvmq',
+406 silly audit report       title: "Next.js's Middleware / Proxy redirects can be cache-poisoned",
+406 silly audit report       severity: 'low',
+406 silly audit report       vulnerable_versions: '>=12.2.0 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118944,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-ffhc-5mcf-pf4q',
+406 silly audit report       title: 'Next.js vulnerable to cross-site scripting in App Router applications using CSP nonces',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=13.4.0 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118946,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-vfv6-92ff-j949',
+406 silly audit report       title: 'Next.js vulnerable to cache poisoning via collisions in React Server Component cache-busting',
+406 silly audit report       severity: 'low',
+406 silly audit report       vulnerable_versions: '>=13.4.6 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118948,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-gx5p-jg67-6x7h',
+406 silly audit report       title: 'Next.js has cross-site scripting in beforeInteractive scripts with untrusted input',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118950,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-mg66-mrh9-m8jx',
+406 silly audit report       title: 'Next.js vulnerable to Denial of Service via connection exhaustion in applications using Cache Components',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=15.0.0 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118952,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-h64f-5h5j-jqjh',
+406 silly audit report       title: 'Next.js has a Denial of Service in the Image Optimization API',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118954,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-c4j6-fc7j-m34r',
+406 silly audit report       title: 'Next.js vulnerable to server-side request forgery in applications using WebSocket upgrades',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=13.4.13 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118956,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-492v-c6pp-mqqv',
+406 silly audit report       title: 'Next.js has a Middleware / Proxy bypass through dynamic route parameter injection',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=15.4.0 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118958,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-wfc6-r584-vfw7',
+406 silly audit report       title: 'Next.js vulnerable to cache poisoning in React Server Component responses',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=14.2.0 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118960,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-267c-6grr-h53f',
+406 silly audit report       title: 'Next.js has a Middleware / Proxy bypass in App Router applications via segment-prefetch routes',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=15.2.0 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1118962,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-36qx-fr4f-26g5',
+406 silly audit report       title: 'Next.js has a Middleware / Proxy bypass in Pages Router applications using i18n',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=12.2.0 <15.5.16',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1112593,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-9g9p-9gw9-jx7f',
+406 silly audit report       title: 'Next.js self-hosted applications vulnerable to DoS via Image Optimizer remotePatterns configuration',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.10',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1112648,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-h25m-26qc-wcjf',
+406 silly audit report       title: 'Next.js HTTP request deserialization can lead to DoS when using insecure React Server Components',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=15.5.1-canary.0 <15.5.10',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1114897,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-ggv3-7p47-pfv8',
+406 silly audit report       title: 'Next.js: HTTP request smuggling in rewrites',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=9.5.0 <15.5.13',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1114940,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-3x4c-7xq6-9pq8',
+406 silly audit report       title: 'Next.js: Unbounded next/image disk cache growth can exhaust storage',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.14',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1116376,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-q4gf-8mx6-v5v3',
+406 silly audit report       title: 'Next.js has a Denial of Service with Server Components',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.15',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1124185,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-89xv-2m56-2m9x',
+406 silly audit report       title: 'Next.js: Server-Side Request Forgery in Server Actions on custom servers',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=14.1.1 <15.5.21',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1124172,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-m99w-x7hq-7vfj',
+406 silly audit report       title: 'Next.js: Denial of Service in App Router using Server Actions',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.21',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1124187,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-68g3-v927-f742',
+406 silly audit report       title: 'Next.js: Cache confusion of response bodies for requests with bodies',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.21',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1124189,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-4633-3j49-mh5q',
+406 silly audit report       title: 'Next.js: Cache confusion of response bodies for requests with bodies containing invalid UTF-8 byte sequences',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.21',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1124191,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-4c39-4ccg-62r3',
+406 silly audit report       title: 'Next.js: Unbounded Server Action payload in Edge runtime',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.21',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1124193,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-p9j2-gv94-2wf4',
+406 silly audit report       title: 'Next.js: Server-Side Request Forgery in rewrites via attacker-controlled destination hostname',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=12.0.0 <15.5.21',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1124195,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-q8wf-6r8g-63ch',
+406 silly audit report       title: 'Next.js: Denial of Service in the Image Optimization API using SVGs',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=15.5.0 <15.5.21',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1124197,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-955p-x3mx-jcvp',
+406 silly audit report       title: 'Next.js: Unauthenticated disclosure of internal Server Function endpoints',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.21',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1193677,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-p293-qw3h-jr36',
+406 silly audit report       title: 'Next.js: Unauthenticated Remote Code Execution on windows-hosted servers',
+406 silly audit report       severity: 'critical',
+406 silly audit report       vulnerable_versions: '>=13.4.0 <15.5.24',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1193733,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-2xp9-vwfh-vxw4',
+406 silly audit report       title: 'Next.js: Unauthenticated Remote Code Execution in Image Optimization API when AVIF files are used',
+406 silly audit report       severity: 'critical',
+406 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.24',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1241494,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-mcj8-r9mp-w47p',
+406 silly audit report       title: 'Next.js has cache poisoning in SSG/ISR rendering that leads to cross-user content substitution and persistent denial of service',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=15.0.0 <15.5.27',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1241491,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-4jqv-mc3x-m676',
+406 silly audit report       title: 'Next.js has cache poisoning of SSG and ISR pages in self-hosted applications',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=15.0.0 <15.5.27',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1242819,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-p3m5-59mp-jv5r',
+406 silly audit report       title: 'Next.js: Denial of Service in App Router using Server Actions',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=13.0.0 <=15.5.27',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1242817,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-2464-fhr4-w9xw',
+406 silly audit report       title: 'Next.js: Unauthenticated Remote Code Execution in Image Optimization API when SVG files are used',
+406 silly audit report       severity: 'critical',
+406 silly audit report       vulnerable_versions: '>=10.0.0 <=15.5.27',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1244536,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-26hh-7cqf-hhc6',
+406 silly audit report       title: 'Next.js has a Middleware / Proxy bypass in App Router applications via segment-prefetch routes - Incomplete Fix Follow-Up',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '>=15.2.0 <15.5.18',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1248079,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-7qx7-33qx-rqx2',
+406 silly audit report       title: 'Next.js: SVG rejection bypass in the image optimization',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=15.0.0 <=15.5.28',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1248081,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-f3mh-rxg3-f5g2',
+406 silly audit report       title: 'Next.js: HttpOnly cookie exposure through internal response header on Next.js Edge runtime routes',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '>=15.0.0 <=15.5.28',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1248082,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-pc58-hwjq-p385',
+406 silly audit report       title: 'Next.js: Cross-client response injection and disclosure in self-hosted Next.js applications forwarding fetched responses',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '<=15.5.28',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     }
+406 silly audit report   ],
+406 silly audit report   postcss: [
+406 silly audit report     {
+406 silly audit report       id: 1130709,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-fxqj-rqcc-2cmp',
+406 silly audit report       title: 'PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '<=8.5.22',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1117015,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-qx2v-qp2m-jg93',
+406 silly audit report       title: 'PostCSS has XSS via Unescaped </style> in its CSS Stringify Output',
+406 silly audit report       severity: 'moderate',
+406 silly audit report       vulnerable_versions: '<8.5.10',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1124252,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-6g55-p6wh-862q',
+406 silly audit report       title: 'PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '<=8.5.11',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1139510,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-r28c-9q8g-f849',
+406 silly audit report       title: 'PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '<=8.5.17',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     }
+406 silly audit report   ],
+406 silly audit report   sharp: [
+406 silly audit report     {
+406 silly audit report       id: 1124066,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-f88m-g3jw-g9cj',
+406 silly audit report       title: 'sharp inherited vulnerabilities in libvips: CVE-2026-33327, CVE-2026-33328, CVE-2026-35590, CVE-2026-35591',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '<0.35.0',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1193725,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-rgj7-g3m4-5g8c',
+406 silly audit report       title: 'sharp: Vulnerabilities in libheif: GHSA-g89c-p67h-r497 and GHSA-2jg2-4ch7-h545',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '<0.35.4',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     },
+406 silly audit report     {
+406 silly audit report       id: 1241331,
+406 silly audit report       url: 'https://github.com/advisories/GHSA-wq5f-xc86-pv6w',
+406 silly audit report       title: 'sharp : Vulnerability in librsvg dependency CVE-2026-96889',
+406 silly audit report       severity: 'high',
+406 silly audit report       vulnerable_versions: '<0.35.5',
+406 silly audit report       cwe: [Array],
+406 silly audit report       cvss: [Object]
+406 silly audit report     }
+406 silly audit report   ]
+406 silly audit report }
+407 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+408 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+409 silly packumentCache corgi:https://registry.npmjs.org/sharp cache-miss
+410 http fetch GET 200 https://registry.npmjs.org/loose-envify 1915ms (cache miss)
+411 silly packumentCache corgi:https://registry.npmjs.org/loose-envify set size:undefined disposed:false
+412 http fetch GET 200 https://registry.npmjs.org/napi-postinstall 1930ms (cache miss)
+413 silly packumentCache corgi:https://registry.npmjs.org/napi-postinstall set size:undefined disposed:false
+414 http cache https://registry.npmjs.org/next/-/next-15.5.9.tgz 3281ms (cache hit)
+415 http fetch GET 200 https://registry.npmjs.org/which 4674ms (cache miss)
+416 silly packumentCache corgi:https://registry.npmjs.org/which set size:undefined disposed:false
+417 http fetch GET 200 https://registry.npmjs.org/json5 4795ms (cache miss)
+418 silly packumentCache corgi:https://registry.npmjs.org/json5 set size:undefined disposed:false
+419 http cache https://registry.npmjs.org/next 3780ms (cache hit)
+420 silly packumentCache corgi:https://registry.npmjs.org/next set size:25855785 disposed:false
+421 http cache https://registry.npmjs.org/postcss 9210ms (cache hit)
+422 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:364653 disposed:false
+423 http cache https://registry.npmjs.org/sharp 9222ms (cache hit)
+424 silly packumentCache corgi:https://registry.npmjs.org/sharp set size:309642 disposed:false
+425 http cache https://registry.npmjs.org/napi-postinstall/-/napi-postinstall-0.3.8.tgz 9297ms (cache hit)
+426 http fetch GET 200 https://registry.npmjs.org/semver 11225ms (cache miss)
+427 silly packumentCache corgi:https://registry.npmjs.org/semver set size:undefined disposed:false
+428 http fetch GET 200 https://registry.npmjs.org/resolve 11254ms (cache miss)
+429 silly packumentCache corgi:https://registry.npmjs.org/resolve set size:undefined disposed:false
+430 http cache https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz 9442ms (cache hit)
+431 http cache https://registry.npmjs.org/which/-/which-2.0.2.tgz 6697ms (cache hit)
+432 http fetch GET 200 https://registry.npmjs.org/semver 11351ms (cache miss)
+433 silly packumentCache corgi:https://registry.npmjs.org/semver set size:undefined disposed:false
+434 http fetch GET 200 https://registry.npmjs.org/semver 11356ms (cache miss)
+435 silly packumentCache corgi:https://registry.npmjs.org/semver set size:undefined disposed:false
+436 http fetch GET 200 https://registry.npmjs.org/semver 11380ms (cache miss)
+437 silly packumentCache corgi:https://registry.npmjs.org/semver set size:undefined disposed:false
+438 http cache https://registry.npmjs.org/json5/-/json5-1.0.2.tgz 6575ms (cache hit)
+439 http fetch GET 200 https://registry.npmjs.org/js-yaml 11382ms (cache miss)
+440 silly packumentCache corgi:https://registry.npmjs.org/js-yaml set size:undefined disposed:false
+441 http fetch GET 200 https://registry.npmjs.org/nanoid 11513ms (cache miss)
+442 silly packumentCache corgi:https://registry.npmjs.org/nanoid set size:undefined disposed:false
+443 http fetch GET 200 https://registry.npmjs.org/jiti 11532ms (cache miss)
+444 silly packumentCache corgi:https://registry.npmjs.org/jiti set size:undefined disposed:false
+445 http cache https://registry.npmjs.org/semver/-/semver-6.3.2.tgz 344ms (cache hit)
+446 http cache https://registry.npmjs.org/resolve/-/resolve-2.0.0-next.7.tgz 344ms (cache hit)
+447 http cache https://registry.npmjs.org/semver/-/semver-6.3.2.tgz 251ms (cache hit)
+448 http cache https://registry.npmjs.org/semver/-/semver-6.3.2.tgz 262ms (cache hit)
+449 http cache https://registry.npmjs.org/semver/-/semver-7.8.6.tgz 258ms (cache hit)
+450 http cache https://registry.npmjs.org/js-yaml/-/js-yaml-4.3.3.tgz 360ms (cache hit)
+451 http fetch GET 200 https://registry.npmjs.org/acorn 11787ms (cache miss)
+452 silly packumentCache corgi:https://registry.npmjs.org/acorn set size:undefined disposed:false
+453 http cache https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz 311ms (cache hit)
+454 http cache https://registry.npmjs.org/jiti/-/jiti-2.7.0.tgz 399ms (cache hit)
+455 http cache https://registry.npmjs.org/acorn/-/acorn-8.19.2.tgz 252ms (cache hit)
+456 http fetch GET 200 https://registry.npmjs.org/eslint 12202ms (cache miss)
+457 silly packumentCache corgi:https://registry.npmjs.org/eslint set size:undefined disposed:false
+458 http cache https://registry.npmjs.org/eslint/-/eslint-9.39.5.tgz 71ms (cache hit)
+459 http fetch GET 200 https://registry.npmjs.org/typescript 13338ms (cache miss)
+460 silly packumentCache corgi:https://registry.npmjs.org/typescript set size:undefined disposed:false
+461 http cache https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz 216ms (cache hit)
+462 silly CHANGE node_modules/which
+463 silly CHANGE node_modules/typescript
+464 silly CHANGE node_modules/semver
+465 silly CHANGE node_modules/resolve
+466 silly CHANGE node_modules/node-exports-info/node_modules/semver
+467 silly CHANGE node_modules/nanoid
+468 silly CHANGE node_modules/napi-postinstall
+469 silly CHANGE node_modules/next
+470 silly CHANGE node_modules/loose-envify
+471 silly CHANGE node_modules/json5
+472 silly CHANGE node_modules/js-yaml
+473 silly CHANGE node_modules/jiti
+474 silly CHANGE node_modules/eslint-plugin-react/node_modules/semver
+475 silly CHANGE node_modules/eslint-plugin-import/node_modules/semver
+476 silly CHANGE node_modules/eslint
+477 silly CHANGE node_modules/acorn
+478 verbose cwd F:\kerja\ngoding\test-kerja\belajarPas
+479 verbose os Windows_NT 10.0.26300
+480 verbose node v24.14.0
+481 verbose npm  v11.11.1
+482 verbose exit 0
+483 info ok
