@@ -1,128 +1,71 @@
-# Mini-PRD: BelajarPas Mini Kuis
+# Mini-PRD: Kuis Pengetahuan BelajarPas
 
 ## 1. Ringkasan Aplikasi & User Flow
 
-**Tujuan:** mengubah pengunjung landing page menjadi pengguna kuis gaya belajar singkat, lalu memberikan profil belajar dan saran praktis yang bisa langsung dicoba.
+**Tujuan:** menguji pengetahuan dasar pelajar dalam Matematika, Bahasa Indonesia, dan PPKN, lalu menampilkan nilai keseluruhan serta nilai per mata pelajaran.
 
-**Audiens:** pelajar yang ingin memahami pendekatan belajar yang terasa cocok bagi dirinya.
+**Alur:** CTA landing page membuka `/kuis` → jawab 8 soal (1 soal per layar) → isi nama dan email → submit valid → lihat skor. Pengguna dapat kembali untuk mengubah jawaban dan mengulang kuis dari awal.
 
-**Alur wajib:**
+**Komposisi soal:** 3 Matematika, 3 Bahasa Indonesia, 2 PPKN. Setiap soal memiliki empat opsi dan satu jawaban benar.
 
-1. CTA di landing page membuka `/kuis`.
-2. Tahap **Kuis** menampilkan satu dari delapan pertanyaan per layar. Pengguna memilih satu jawaban, dapat kembali untuk mengubah pilihan, dan melihat progres.
-3. Setelah jawaban pertanyaan kedelapan dipilih, aplikasi berpindah otomatis ke tahap **Form Data Diri**. Hasil belum boleh ditampilkan.
-4. Pengguna mengisi nama dan email. Setelah validasi berhasil, submit menyimpan data ke state client dan simulasi payload; aplikasi lalu menampilkan **Hasil & Tips**.
-5. Pengguna dapat memilih **Ulangi Kuis** untuk menghapus state kuis dan kembali ke pertanyaan pertama, atau kembali ke landing page.
+## 2. Draf Lengkap 8 Pertanyaan beserta Pilihan Jawaban
 
-**Catatan produk:** kuis memberi rekomendasi awal untuk refleksi, bukan diagnosis ilmiah atau klaim bahwa setiap orang hanya memiliki satu gaya belajar.
+| ID | Mapel | Pertanyaan | Pilihan | Kunci & pembahasan |
+| --- | --- | --- | --- | --- |
+| Q1 | Matematika | Berapakah hasil dari 24 + 18? | A. 38 · B. 42 · C. 44 · D. 48 | **B. 42** — 24 + 18 = 42. |
+| Q2 | Matematika | Berapakah hasil dari ¾ + ⅛? | A. ⅝ · B. ⅞ · C. 1 · D. 1⅛ | **B. ⅞** — ¾ = 6/8, jadi 6/8 + 1/8 = 7/8. |
+| Q3 | Matematika | Satu pensil harganya Rp4.500. Berapa harga 6 pensil? | A. Rp24.000 · B. Rp26.000 · C. Rp27.000 · D. Rp30.000 | **C. Rp27.000** — 6 × Rp4.500 = Rp27.000. |
+| Q4 | Bahasa Indonesia | Apa gagasan utama kalimat: “Setiap pagi, Rani menyiram tanaman di halaman agar tetap segar.”? | A. Rani menyiram tanaman setiap pagi. · B. Halaman Rani sangat luas. · C. Tanaman harus dipindahkan ke dalam rumah. · D. Rani membeli tanaman baru. | **A** — Kalimat terutama menjelaskan kegiatan Rani menyiram tanaman setiap pagi. |
+| Q5 | Bahasa Indonesia | Manakah penulisan kata baku yang tepat? | A. Aktifitas · B. Aktivitas · C. Aktipitas · D. Aktifvitas | **B. Aktivitas** — Bentuk baku adalah “aktivitas”. |
+| Q6 | Bahasa Indonesia | Kalimat “Angin malam berbisik di antara pepohonan” menggunakan majas apa? | A. Hiperbola · B. Metafora · C. Personifikasi · D. Litotes | **C. Personifikasi** — Sifat manusia “berbisik” diberikan kepada angin. |
+| Q7 | PPKN | Contoh sikap yang sesuai dengan sila ketiga Pancasila adalah … | A. Memaksakan pendapat kepada teman · B. Bekerja sama dan menjaga kerukunan meski berbeda · C. Memilih teman hanya dari daerah yang sama · D. Mengabaikan hasil kesepakatan bersama | **B** — Sila Persatuan Indonesia mengajak kita menjaga kerukunan dalam keberagaman. |
+| Q8 | PPKN | Keputusan bersama sebaiknya diambil melalui … | A. Musyawarah untuk mencapai mufakat · B. Keputusan satu orang tanpa berdiskusi · C. Mengikuti pendapat yang paling keras · D. Membatalkan diskusi bersama | **A** — Musyawarah untuk mufakat mencerminkan pengamalan sila keempat. |
 
-## 2. Draf Lengkap 8 Pertanyaan Kuis beserta Pilihan Jawabannya
+## 3. Logika Penilaian & Tampilan Hasil
 
-Setiap pertanyaan wajib dijawab dengan memilih satu opsi. Setiap opsi membawa satu kategori profil sebagai nilai `profileId`.
+- Setiap jawaban benar bernilai 1; jawaban salah bernilai 0. Tidak ada pengurangan nilai.
+- Nilai total: `round(jumlahBenar / 8 × 100)`, dalam rentang 0–100.
+- Nilai mapel: `round(jumlahBenarMapel / jumlahSoalMapel × 100)`. Tampilkan jumlah benar dan nilai tiap mapel.
+- Umpan balik nilai: 85–100 **Hebat sekali!**; 70–84 **Bagus, teruskan!**; 50–69 **Terus berlatih!**; 0–49 **Yuk, belajar lagi!**
+- Hasil hanya muncul setelah form nama/email valid dan berhasil disubmit.
+- Hasil menampilkan sapaan dengan nama, skor total `/100`, jumlah jawaban benar dari 8, nilai Matematika, Bahasa Indonesia, PPKN, dan umpan balik singkat.
+- Payload simulasi `{ name, email, answers, result }` dicetak ke `console.log` saat submit valid.
 
-| ID | Pertanyaan | Opsi jawaban (`profileId`) |
-| --- | --- | --- |
-| Q1 | Saat mulai mempelajari topik baru, apa yang paling membantumu memahami gambaran besarnya? | A. Melihat diagram, peta konsep, atau contoh visual (`visual_terstruktur`); B. Mencoba contoh atau latihan langsung (`praktik_langsung`); C. Mendengar penjelasan lalu mendiskusikannya (`auditori_diskusi`); D. Membaca sendiri dan menulis rangkuman (`reflektif_mandiri`). |
-| Q2 | Ketika penjelasan terasa rumit, apa langkah pertamamu? | A. Mengubahnya menjadi bagan atau daftar visual (`visual_terstruktur`); B. Mencari soal/contoh untuk dicoba (`praktik_langsung`); C. Bertanya atau menjelaskan ulang dengan suara (`auditori_diskusi`); D. Membaca ulang perlahan dan mencatat bagian penting (`reflektif_mandiri`). |
-| Q3 | Bentuk catatan seperti apa yang paling mungkin kamu tinjau kembali? | A. Catatan berwarna dengan struktur, panah, atau mind map (`visual_terstruktur`); B. Langkah kerja, contoh, dan hasil percobaan (`praktik_langsung`); C. Poin diskusi atau penjelasan yang kuucapkan (`auditori_diskusi`); D. Rangkuman tertulis dengan pertanyaan untuk direnungkan (`reflektif_mandiri`). |
-| Q4 | Bagaimana kamu paling suka berlatih sebelum ujian atau presentasi? | A. Meninjau diagram, kartu visual, atau ringkasan berlayout (`visual_terstruktur`); B. Mengerjakan latihan simulasi berulang (`praktik_langsung`); C. Melakukan tanya jawab atau belajar bersama (`auditori_diskusi`); D. Berlatih sendiri lalu mengevaluasi catatan (`reflektif_mandiri`). |
-| Q5 | Jika punya 20 menit untuk belajar, kegiatan mana yang paling menarik bagimu? | A. Menyusun peta konsep ringkas (`visual_terstruktur`); B. Mengerjakan satu tantangan atau latihan (`praktik_langsung`); C. Mendengar penjelasan singkat dan membahasnya (`auditori_diskusi`); D. Membaca satu bagian lalu menulis inti pemahamanku (`reflektif_mandiri`). |
-| Q6 | Apa yang membuatmu merasa sudah memahami sebuah materi? | A. Aku dapat melihat hubungan antarkonsep dalam diagram (`visual_terstruktur`); B. Aku dapat menerapkan materi untuk menyelesaikan contoh (`praktik_langsung`); C. Aku dapat menjelaskan atau mendiskusikannya dengan lancar (`auditori_diskusi`); D. Aku dapat menuliskan kembali pemahamanku dengan kata-kataku sendiri (`reflektif_mandiri`). |
-| Q7 | Saat kehilangan fokus, cara mana yang paling membantumu kembali belajar? | A. Merapikan tampilan catatan dan menandai poin penting (`visual_terstruktur`); B. Beralih ke latihan singkat yang aktif (`praktik_langsung`); C. Mengajak teman berdiskusi atau mendengar penjelasan (`auditori_diskusi`); D. Mengambil jeda sejenak lalu melanjutkan sendiri dengan target kecil (`reflektif_mandiri`). |
-| Q8 | Untuk topik yang menantang, dukungan belajar seperti apa yang akan kamu pilih? | A. Infografik, ilustrasi, atau peta langkah (`visual_terstruktur`); B. Demonstrasi, eksperimen, atau proyek mini (`praktik_langsung`); C. Tutor, kelompok diskusi, atau penjelasan audio (`auditori_diskusi`); D. Bacaan bertahap, jurnal belajar, dan waktu berpikir mandiri (`reflektif_mandiri`). |
+## 4. Spesifikasi Form Nama & Email
 
-## 3. Logika Penilaian (Scoring Logic) & Daftar Kategori Hasil + Tips Singkatnya
+- Form tampil otomatis setelah soal Q8 dijawab. Tidak boleh melewati form untuk melihat skor.
+- Nama wajib diisi dan minimal 2 karakter sesudah `trim()`.
+- Email wajib diisi, bebas spasi, dan mengikuti format praktis `nama@domain.tld`.
+- Pesan error spesifik muncul di bawah field terkait; field dan pesan terhubung dengan atribut aksesibilitas.
+- Tombol submit berlabel **“Lihat Nilai Kuis”**. Cegah double-submit saat proses berlangsung.
 
-### Perhitungan skor
+## 5. State & Struktur Komponen Frontend
 
-- Inisialisasi skor empat profil pada `0`.
-- Setiap jawaban menambah `1` pada profil yang ditetapkan opsi terpilih. Delapan jawaban menghasilkan delapan poin total.
-- Hasil adalah profil dengan skor tertinggi.
-- **Aturan seri deterministik:** jika ada beberapa profil dengan skor tertinggi yang sama, pilih profil yang mendapat poin dari jawaban paling akhir di antara profil seri. Implementasi dapat mengiterasi jawaban dari Q8 ke Q1 lalu mengambil profil seri pertama yang ditemui. Jika data jawaban tidak lengkap, jangan hitung hasil atau tampilkan hasil; arahkan pengguna kembali ke kuis.
-- Hasil dihitung setelah form valid dan disubmit. Jangan menampilkan skor atau profil sebelum submit berhasil.
-
-### Kategori hasil
-
-| `profileId` | Nama profil | Deskripsi singkat | Tips praktis |
-| --- | --- | --- | --- |
-| `visual_terstruktur` | Visual Terstruktur | Kamu cenderung terbantu saat materi disusun menjadi hubungan dan langkah yang terlihat jelas. | 1. Ubah satu topik menjadi peta konsep sederhana. 2. Gunakan judul dan warna secara konsisten untuk mengelompokkan ide. 3. Tutup catatan lalu gambar ulang hubungan utama dari ingatan. 4. Pecah materi panjang menjadi diagram atau kartu ringkas. |
-| `praktik_langsung` | Praktik Langsung | Kamu cenderung cepat memahami kegunaan konsep saat dapat mencoba, membuat, atau memecahkan sesuatu. | 1. Awali sesi dengan satu soal atau tugas kecil. 2. Pelajari konsep seperlunya, lalu langsung terapkan pada contoh. 3. Gunakan proyek mini atau simulasi untuk materi yang abstrak. 4. Catat kesalahan dan ulangi latihan serupa setelah jeda. |
-| `auditori_diskusi` | Auditori / Diskusi | Kamu cenderung terbantu saat mendengar penjelasan, mengucapkan kembali ide, atau bertukar pertanyaan. | 1. Jelaskan materi dengan suara seolah mengajar teman. 2. Buat sesi tanya jawab singkat bersama teman. 3. Rekam rangkuman audio singkat untuk ditinjau kembali. 4. Setelah diskusi, tulis kesimpulan utama agar ide penting tetap terdokumentasi. |
-| `reflektif_mandiri` | Reflektif Mandiri | Kamu cenderung nyaman membangun pemahaman dengan membaca, berpikir tenang, dan merangkum sendiri. | 1. Tetapkan satu target belajar kecil sebelum mulai. 2. Baca materi dalam bagian pendek lalu tulis kembali intinya. 3. Simpan pertanyaan yang belum terjawab untuk ditinjau kemudian. 4. Akhiri sesi dengan refleksi: apa yang dipahami dan apa langkah berikutnya. |
-
-**Bentuk data yang disarankan:** `questions[]` dengan `id`, `prompt`, dan `options[]` berisi `id`, `label`, `profileId`; `profiles` berupa map dari `profileId` ke `name`, `description`, dan `tips[]`. Data ini menjadi satu sumber untuk tampilan dan scoring.
-
-## 4. Spesifikasi Form Nama & Email (Aturan Validasi & Simulasi Submit)
-
-- Form muncul otomatis setelah pengguna memilih jawaban Q8.
-- Field **Nama** dan **Email** wajib diisi. Label terhubung ke input; gunakan tipe input yang sesuai (`text` dan `email`).
-- Nama valid jika `trim()` menghasilkan sekurangnya dua karakter. Simpan nama yang sudah di-trim.
-- Email valid jika tidak kosong dan cocok dengan validasi format email praktis: satu bagian lokal, karakter `@`, domain dengan setidaknya satu titik, serta tidak ada spasi. Normalisasi dengan `trim()`; tidak wajib mengubah kapitalisasi.
-- Tampilkan pesan spesifik di dekat field terkait, misalnya **“Nama minimal 2 karakter.”**, **“Email wajib diisi.”**, atau **“Masukkan alamat email yang valid.”** Hubungkan pesan error ke input dengan atribut aksesibilitas.
-- Tombol submit berlabel **“Lihat Hasil & Tips Belajarku”**. Form dapat dikirim dengan tombol maupun keyboard.
-- Saat submit, validasi ulang kedua field dan pastikan delapan jawaban tersedia. Jika tidak valid, tetap di form dan tampilkan error; hasil tidak boleh muncul.
-- Cegah submit ganda dengan status `isSubmitting`; nonaktifkan tombol saat proses singkat berlangsung. Setelah berhasil, hitung profil, susun payload `{ name, email, answers, result }`, simpan ke client-side state, dan cetak payload ke `console.log` sebagai simulasi submit sebelum berpindah ke hasil.
-- Tidak ada request jaringan atau penyimpanan permanen yang diwajibkan. Bila `localStorage` dipakai, jangan menyimpan data sensitif tanpa kebutuhan dan jangan menjadikannya syarat flow.
-
-## 5. Desain State & Struktur Komponen Frontend
-
-### State minimum
-
-- `stage`: salah satu dari `quiz`, `lead_form`, `result`.
-- `currentQuestionIndex`: indeks soal aktif (0–7).
-- `answers`: map `questionId -> optionId`; jawaban tetap ada ketika pengguna kembali.
-- `name`, `email`: nilai form.
-- `errors`: error per field.
-- `isSubmitting`: flag untuk mencegah submit ganda.
-- `resultProfileId`: ID profil yang ditetapkan setelah submit sukses.
-
-State dapat dikelola oleh `QuizContainer` dengan React state dan callback terkontrol. `stage` bergerak berurutan `quiz -> lead_form -> result`; aksi kembali hanya berpindah antarpertanyaan selama kuis. Reset mengosongkan seluruh state dan kembali ke Q1.
-
-### Komponen yang disarankan
-
-- `app/kuis/page.tsx`: route `/kuis`, metadata, dan render container.
-- `components/quiz/QuizContainer.tsx`: pemilik state, transisi tahap, pemilihan jawaban, validasi, scoring, dan reset.
-- `components/quiz/ProgressBar.tsx`: progres numerik dan visual untuk pertanyaan 1–8.
-- `components/quiz/QuestionCard.tsx`: prompt, pilihan jawaban, dan tombol kembali.
-- `components/quiz/LeadForm.tsx`: field nama/email, validasi, error, submit, dan status tombol.
-- `components/quiz/ResultView.tsx`: sapaan personal, nama profil, deskripsi, empat tips, tombol ulangi, dan tautan kembali ke `/`.
-- `data/quizData.ts` atau `data/quizData.js`: delapan pertanyaan, pilihan, profil, deskripsi, dan tips sebagai data terpusat.
-- Fungsi scoring terpisah dapat berada di `data/quizData` atau `lib/quizScoring`; fungsi tersebut harus murni dan mudah ditinjau.
-
-### Perilaku tampilan
-
-- Mobile-first, satu pertanyaan per layar, tanpa horizontal overflow.
-- Opsi berupa tombol/card lebar dengan area sentuh nyaman (minimal 44 × 44 CSS px), indikator pilihan yang jelas, dan focus state keyboard.
-- Saat opsi dipilih, simpan jawaban dan lanjut ke pertanyaan berikutnya. Pada Q8, lanjut ke form.
-- Tombol **Kembali** pada Q1 dinonaktifkan atau tidak ditampilkan. Pada pertanyaan berikutnya, tombol memundurkan indeks tanpa menghapus jawaban yang telah tersimpan.
-- Gunakan transisi singkat dan tidak menghalangi input; konten tetap dapat digunakan dengan `prefers-reduced-motion`.
+- `stage`: `quiz`, `lead_form`, atau `result`.
+- `currentQuestionIndex`: 0–7.
+- `answers`: map `questionId -> optionId`.
+- State form: `name`, `email`, `errors`, `isSubmitting`.
+- `result`: nilai total, jumlah benar, serta breakdown nilai per mapel.
+- `data/quizData.ts`: daftar soal, mapel, opsi, kunci jawaban, dan pembahasan.
+- `lib/quizScoring.ts`: kalkulasi murni yang mengembalikan nilai total dan mapel.
+- `QuizContainer`: mengatur urutan tahap, jawaban, validasi, kalkulasi, dan reset.
+- `ProgressBar`, `QuestionCard`, `LeadForm`, `ResultView`: komponen tampilan untuk tiap bagian alur.
 
 ## 6. Out of Scope
 
-MVP ini hanya menyediakan kuis dan simulasi di sisi client. Belum ada:
-
-- Integrasi database atau penyimpanan hasil yang persisten.
-- Pengiriman email, email automation, CRM, atau integrasi pemasaran.
-- Backend API atau layanan autentikasi/login.
-- Payment gateway, pembelian, atau langganan.
-- Validasi email melalui tautan, verifikasi identitas, atau perlindungan bot tingkat produksi.
-- Klaim diagnosis psikologis atau hasil yang tervalidasi secara ilmiah.
+Belum termasuk database, backend API, login, payment gateway, penyimpanan hasil permanen, email automation, leaderboard, timer, bank soal dinamis, dan analitik belajar lintas sesi.
 
 ## 7. Acceptance Criteria
 
-- [ ] CTA dari landing page membuka route `/kuis`.
-- [ ] Kuis memiliki tepat delapan pertanyaan, satu pertanyaan per layar, dengan 3–4 pilihan pada setiap pertanyaan.
-- [ ] Progress menampilkan nomor pertanyaan aktif dari delapan dan indikator visual yang sesuai.
-- [ ] Pengguna dapat kembali ke soal sebelumnya dan mengubah jawaban; jawaban lain tetap tersimpan.
-- [ ] Setelah memilih jawaban Q8, form data diri muncul otomatis; hasil belum terlihat.
-- [ ] Nama kosong atau kurang dari dua karakter setelah trim menghasilkan pesan error yang jelas.
-- [ ] Email kosong dan format email tidak valid menghasilkan pesan error yang jelas di field email.
-- [ ] Submit form tidak berhasil ketika data invalid atau jawaban belum lengkap; hasil tetap tersembunyi.
-- [ ] Submit valid menampilkan hasil dengan sapaan nama, satu profil, deskripsi, dan 3–4 tips yang cocok dengan profil tersebut.
-- [ ] Perhitungan menghitung seluruh jawaban sesuai `profileId`; tie menghasilkan profil deterministik sesuai aturan seri.
-- [ ] Payload simulasi berisi nama, email, jawaban, dan hasil serta dicetak saat submit valid.
-- [ ] Submit ganda dicegah selama status submit aktif.
-- [ ] Tombol **Ulangi Kuis** membersihkan jawaban, form, error, hasil, dan kembali ke pertanyaan pertama.
-- [ ] Tautan kembali ke landing page membuka `/`.
-- [ ] Pada viewport mobile, pertanyaan dan opsi mudah dibaca/ditap, dapat dioperasikan dengan keyboard, dan tidak menyebabkan horizontal overflow.
-- [ ] Tidak ada database, email automation asli, login, payment gateway, atau fitur di luar cakupan MVP.
+- [ ] Terdapat tepat 8 soal: 3 Matematika, 3 Bahasa Indonesia, dan 2 PPKN.
+- [ ] Tiap soal menampilkan satu pertanyaan dengan empat opsi dan hanya satu kunci jawaban benar.
+- [ ] Satu soal tampil per layar, progress menunjukkan nomor dari 8, dan pengguna dapat kembali tanpa kehilangan jawaban.
+- [ ] Setelah Q8, form nama/email tampil; hasil tidak tersedia sebelum form lolos validasi dan disubmit.
+- [ ] Validasi nama dan email menampilkan error spesifik dan mencegah submit ganda.
+- [ ] Nilai total sama dengan jumlah jawaban benar dibagi 8, dikali 100, lalu dibulatkan.
+- [ ] Nilai per mapel sesuai jumlah benar terhadap jumlah soal mapel tersebut.
+- [ ] Hasil menampilkan sapaan nama, nilai total dari 100, jawaban benar dari 8, breakdown tiga mapel, dan umpan balik rentang nilai.
+- [ ] Payload simulasi mencakup nama, email, jawaban, dan seluruh hasil skor.
+- [ ] Tombol ulangi menghapus state dan kembali ke soal pertama; tautan kembali menuju `/`.
+- [ ] Kuis nyaman digunakan di mobile dan tidak memiliki horizontal overflow.
+

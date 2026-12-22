@@ -20,16 +20,16 @@ export function HeroSection() {
             <span className="size-1.5 rounded-full bg-[#87b348]" /> Kenali cara belajarmu
           </div>
           <h1 className="serif max-w-175 text-[clamp(2.15rem,9vw,5rem)] leading-[.99] tracking-[-.055em] text-[#19392e] sm:text-[clamp(3.5rem,7vw,5.3rem)]">
-            Berhenti Belajar dengan Cara yang Salah. Temukan Metode Belajarmu dalam 2 Menit.
+            Uji Kemampuanmu dalam 2 Menit. Tiga Mata Pelajaran, Satu Skor.
           </h1>
           <p className="mt-4 max-w-150 text-[14px] leading-[1.55] text-[#617168] sm:mt-6 sm:text-lg sm:leading-8">
-            BelajarPas menyusun rencana belajar khusus sesuai gaya, target, dan waktu luangmu—tanpa materi yang membuang waktu.
+            Jawab kuis singkat Matematika, Bahasa Indonesia, dan PPKN. Lihat nilai total serta hasil tiap mata pelajaran.
           </p>
           <div className="mt-5 flex flex-col items-start gap-3 sm:mt-8 sm:gap-4">
             <CtaLink placement="hero" className="inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-xl bg-[#236b52] px-5 py-3 text-sm font-bold text-white shadow-[0_10px_25px_rgba(35,107,82,.19)] transition hover:-translate-y-0.5 hover:bg-[#174b3b] sm:min-h-14 sm:w-auto sm:px-7 sm:text-base">
-              Ikuti Kuis Gaya Belajar Gratis <span aria-hidden="true">↗</span>
+              Ikuti Kuis Campuran Gratis <span aria-hidden="true">↗</span>
             </CtaLink>
-            <p className="text-xs font-medium tracking-[.01em] text-[#718078] sm:text-sm">Gratis <span className="px-1.5 text-[#9caf91]">•</span> Cuma 2 menit <span className="px-1.5 text-[#9caf91]">•</span> Hasil langsung keluar</p>
+            <p className="text-xs font-medium tracking-[.01em] text-[#718078] sm:text-sm">Gratis <span className="px-1.5 text-[#9caf91]">•</span> 8 soal <span className="px-1.5 text-[#9caf91]">•</span> Nilai langsung keluar</p>
           </div>
         </div>
 

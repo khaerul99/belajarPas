@@ -1,7 +1,7 @@
 const benefits = [
-  { icon: "↗", title: "Materi tepat sasaran", text: "Fokus pada hal yang mendukung tujuanmu, dengan cara yang terasa masuk akal." },
-  { icon: "◷", title: "Cukup 15–30 menit/hari", text: "Sesi singkat yang realistis lebih mudah masuk ke rutinitas sehari-hari." },
-  { icon: "⌁", title: "Progres yang terukur", text: "Tahu apa yang sudah dipahami dan langkah kecil apa yang bisa diambil berikutnya." },
+  { icon: "↗", title: "Tiga mapel dalam satu kuis", text: "Latihan singkat mencakup Matematika, Bahasa Indonesia, dan PPKN." },
+  { icon: "◷", title: "Hanya 8 soal", text: "Satu pertanyaan per layar, nyaman dijawab dari ponsel." },
+  { icon: "⌁", title: "Nilai yang mudah dipahami", text: "Lihat skor total dan nilai terpisah untuk setiap mata pelajaran." },
 ];
 
 export function BenefitsSection() {

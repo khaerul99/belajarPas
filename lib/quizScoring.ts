@@ -1,28 +1,41 @@
-import { profiles, questions, type ProfileId } from "@/data/quizData";
+import { questions, subjects, type Subject } from "@/data/quizData";
 
 export type QuizAnswers = Record<string, string>;
+export type SubjectScore = { correct: number; total: number; score: number };
+export type QuizResult = {
+  score: number;
+  correctCount: number;
+  total: number;
+  bySubject: Record<Subject, SubjectScore>;
+};
 
-export function scoreQuiz(answers: QuizAnswers): ProfileId | null {
+export function scoreQuiz(answers: QuizAnswers): QuizResult | null {
   if (questions.some((question) => !answers[question.id])) return null;
 
-  const scores = Object.fromEntries(
-    Object.keys(profiles).map((profileId) => [profileId, 0]),
-  ) as Record<ProfileId, number>;
+  const bySubject = Object.fromEntries(
+    subjects.map((subject) => [subject, { correct: 0, total: 0, score: 0 }]),
+  ) as Record<Subject, SubjectScore>;
 
+  let correctCount = 0;
   for (const question of questions) {
     const selected = question.options.find((option) => option.id === answers[question.id]);
     if (!selected) return null;
-    scores[selected.profileId] += 1;
+    bySubject[question.subject].total += 1;
+    if (selected.isCorrect) {
+      bySubject[question.subject].correct += 1;
+      correctCount += 1;
+    }
   }
 
-  const highest = Math.max(...Object.values(scores));
-  const tied = new Set<ProfileId>(
-    (Object.keys(scores) as ProfileId[]).filter((profileId) => scores[profileId] === highest),
-  );
-
-  for (const question of [...questions].reverse()) {
-    const selected = question.options.find((option) => option.id === answers[question.id]);
-    if (selected && tied.has(selected.profileId)) return selected.profileId;
+  for (const subject of subjects) {
+    const result = bySubject[subject];
+    result.score = Math.round((result.correct / result.total) * 100);
   }
-  return null;
+
+  return {
+    score: Math.round((correctCount / questions.length) * 100),
+    correctCount,
+    total: questions.length,
+    bySubject,
+  };
 }

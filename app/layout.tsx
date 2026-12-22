@@ -2,8 +2,8 @@ import "./globals.css";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "BelajarPas — Temukan Cara Belajar yang Pas",
-  description: "Temukan metode belajarmu dan mulai dengan rencana belajar yang terasa pas. Ikuti kuis gratis selama 2 menit.",
+  title: "BelajarPas — Kuis Campuran Gratis",
+  description: "Jawab kuis Matematika, Bahasa Indonesia, dan PPKN untuk melihat nilai total dan hasil per mata pelajaran.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

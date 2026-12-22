@@ -1,49 +1,116 @@
-export type ProfileId =
-  | "visual_terstruktur"
-  | "praktik_langsung"
-  | "auditori_diskusi"
-  | "reflektif_mandiri";
+export type Subject = "Matematika" | "Bahasa Indonesia" | "PPKN";
 
-export type QuizOption = { id: string; label: string; profileId: ProfileId };
-export type QuizQuestion = { id: string; prompt: string; options: QuizOption[] };
+export type QuizOption = {
+  id: string;
+  label: string;
+  isCorrect: boolean;
+};
 
-const options = (labels: [string, string, string, string]): QuizOption[] => [
-  { id: "visual", label: labels[0], profileId: "visual_terstruktur" },
-  { id: "praktik", label: labels[1], profileId: "praktik_langsung" },
-  { id: "diskusi", label: labels[2], profileId: "auditori_diskusi" },
-  { id: "refleksi", label: labels[3], profileId: "reflektif_mandiri" },
-];
+export type QuizQuestion = {
+  id: string;
+  subject: Subject;
+  prompt: string;
+  explanation: string;
+  options: QuizOption[];
+};
 
 export const questions: QuizQuestion[] = [
-  { id: "q1", prompt: "Saat mulai mempelajari topik baru, apa yang paling membantumu memahami gambaran besarnya?", options: options(["Melihat diagram, peta konsep, atau contoh visual", "Mencoba contoh atau latihan langsung", "Mendengar penjelasan lalu mendiskusikannya", "Membaca sendiri dan menulis rangkuman"]) },
-  { id: "q2", prompt: "Ketika penjelasan terasa rumit, apa langkah pertamamu?", options: options(["Mengubahnya menjadi bagan atau daftar visual", "Mencari soal atau contoh untuk dicoba", "Bertanya atau menjelaskan ulang dengan suara", "Membaca ulang perlahan dan mencatat bagian penting"]) },
-  { id: "q3", prompt: "Bentuk catatan seperti apa yang paling mungkin kamu tinjau kembali?", options: options(["Catatan berwarna dengan struktur, panah, atau mind map", "Langkah kerja, contoh, dan hasil percobaan", "Poin diskusi atau penjelasan yang kuucapkan", "Rangkuman tertulis dengan pertanyaan untuk direnungkan"]) },
-  { id: "q4", prompt: "Bagaimana kamu paling suka berlatih sebelum ujian atau presentasi?", options: options(["Meninjau diagram, kartu visual, atau ringkasan berlayout", "Mengerjakan latihan simulasi berulang", "Melakukan tanya jawab atau belajar bersama", "Berlatih sendiri lalu mengevaluasi catatan"]) },
-  { id: "q5", prompt: "Jika punya 20 menit untuk belajar, kegiatan mana yang paling menarik bagimu?", options: options(["Menyusun peta konsep ringkas", "Mengerjakan satu tantangan atau latihan", "Mendengar penjelasan singkat dan membahasnya", "Membaca satu bagian lalu menulis inti pemahamanku"]) },
-  { id: "q6", prompt: "Apa yang membuatmu merasa sudah memahami sebuah materi?", options: options(["Aku dapat melihat hubungan antarkonsep dalam diagram", "Aku dapat menerapkan materi untuk menyelesaikan contoh", "Aku dapat menjelaskan atau mendiskusikannya dengan lancar", "Aku dapat menuliskan kembali pemahamanku dengan kata-kataku sendiri"]) },
-  { id: "q7", prompt: "Saat kehilangan fokus, cara mana yang paling membantumu kembali belajar?", options: options(["Merapikan tampilan catatan dan menandai poin penting", "Beralih ke latihan singkat yang aktif", "Mengajak teman berdiskusi atau mendengar penjelasan", "Mengambil jeda sejenak lalu melanjutkan sendiri dengan target kecil"]) },
-  { id: "q8", prompt: "Untuk topik yang menantang, dukungan belajar seperti apa yang akan kamu pilih?", options: options(["Infografik, ilustrasi, atau peta langkah", "Demonstrasi, eksperimen, atau proyek mini", "Tutor, kelompok diskusi, atau penjelasan audio", "Bacaan bertahap, jurnal belajar, dan waktu berpikir mandiri"]) },
+  {
+    id: "q1",
+    subject: "Matematika",
+    prompt: "Berapakah hasil dari 24 + 18?",
+    explanation: "24 + 18 = 42.",
+    options: [
+      { id: "a", label: "38", isCorrect: false },
+      { id: "b", label: "42", isCorrect: true },
+      { id: "c", label: "44", isCorrect: false },
+      { id: "d", label: "48", isCorrect: false },
+    ],
+  },
+  {
+    id: "q2",
+    subject: "Matematika",
+    prompt: "Berapakah hasil dari ¾ + ⅛?",
+    explanation: "¾ sama dengan 6/8. Jadi 6/8 + 1/8 = 7/8.",
+    options: [
+      { id: "a", label: "⅝", isCorrect: false },
+      { id: "b", label: "⅞", isCorrect: true },
+      { id: "c", label: "1", isCorrect: false },
+      { id: "d", label: "1⅛", isCorrect: false },
+    ],
+  },
+  {
+    id: "q3",
+    subject: "Matematika",
+    prompt: "Satu pensil harganya Rp4.500. Berapa harga 6 pensil?",
+    explanation: "6 × Rp4.500 = Rp27.000.",
+    options: [
+      { id: "a", label: "Rp24.000", isCorrect: false },
+      { id: "b", label: "Rp26.000", isCorrect: false },
+      { id: "c", label: "Rp27.000", isCorrect: true },
+      { id: "d", label: "Rp30.000", isCorrect: false },
+    ],
+  },
+  {
+    id: "q4",
+    subject: "Bahasa Indonesia",
+    prompt: "Apa gagasan utama kalimat berikut? “Setiap pagi, Rani menyiram tanaman di halaman agar tetap segar.”",
+    explanation: "Kalimat tersebut terutama menjelaskan kegiatan Rani menyiram tanaman setiap pagi.",
+    options: [
+      { id: "a", label: "Rani menyiram tanaman setiap pagi.", isCorrect: true },
+      { id: "b", label: "Halaman Rani sangat luas.", isCorrect: false },
+      { id: "c", label: "Tanaman harus dipindahkan ke dalam rumah.", isCorrect: false },
+      { id: "d", label: "Rani membeli tanaman baru.", isCorrect: false },
+    ],
+  },
+  {
+    id: "q5",
+    subject: "Bahasa Indonesia",
+    prompt: "Manakah penulisan kata baku yang tepat?",
+    explanation: "Bentuk baku yang benar adalah “aktivitas”, bukan “aktifitas”.",
+    options: [
+      { id: "a", label: "Aktifitas", isCorrect: false },
+      { id: "b", label: "Aktivitas", isCorrect: true },
+      { id: "c", label: "Aktipitas", isCorrect: false },
+      { id: "d", label: "Aktifvitas", isCorrect: false },
+    ],
+  },
+  {
+    id: "q6",
+    subject: "Bahasa Indonesia",
+    prompt: "Kalimat “Angin malam berbisik di antara pepohonan” menggunakan majas apa?",
+    explanation: "Personifikasi memberi sifat atau tindakan manusia, yaitu “berbisik”, kepada angin.",
+    options: [
+      { id: "a", label: "Hiperbola", isCorrect: false },
+      { id: "b", label: "Metafora", isCorrect: false },
+      { id: "c", label: "Personifikasi", isCorrect: true },
+      { id: "d", label: "Litotes", isCorrect: false },
+    ],
+  },
+  {
+    id: "q7",
+    subject: "PPKN",
+    prompt: "Contoh sikap yang sesuai dengan sila ketiga Pancasila adalah …",
+    explanation: "Sila ketiga, Persatuan Indonesia, mengajak kita menjaga kerukunan dalam keberagaman.",
+    options: [
+      { id: "a", label: "Memaksakan pendapat kepada teman", isCorrect: false },
+      { id: "b", label: "Bekerja sama dan menjaga kerukunan meski berbeda", isCorrect: true },
+      { id: "c", label: "Memilih teman hanya dari daerah yang sama", isCorrect: false },
+      { id: "d", label: "Mengabaikan hasil kesepakatan bersama", isCorrect: false },
+    ],
+  },
+  {
+    id: "q8",
+    subject: "PPKN",
+    prompt: "Keputusan bersama sebaiknya diambil melalui …",
+    explanation: "Musyawarah untuk mencapai mufakat mencerminkan pengamalan sila keempat Pancasila.",
+    options: [
+      { id: "a", label: "Musyawarah untuk mencapai mufakat", isCorrect: true },
+      { id: "b", label: "Keputusan satu orang tanpa berdiskusi", isCorrect: false },
+      { id: "c", label: "Mengikuti pendapat yang paling keras", isCorrect: false },
+      { id: "d", label: "Membatalkan diskusi bersama", isCorrect: false },
+    ],
+  },
 ];
 
-export const profiles: Record<ProfileId, { name: string; description: string; tips: string[] }> = {
-  visual_terstruktur: {
-    name: "Visual Terstruktur",
-    description: "Kamu cenderung terbantu saat materi disusun menjadi hubungan dan langkah yang terlihat jelas.",
-    tips: ["Ubah satu topik menjadi peta konsep sederhana.", "Gunakan judul dan warna secara konsisten untuk mengelompokkan ide.", "Tutup catatan lalu gambar ulang hubungan utama dari ingatan.", "Pecah materi panjang menjadi diagram atau kartu ringkas."],
-  },
-  praktik_langsung: {
-    name: "Praktik Langsung",
-    description: "Kamu cenderung cepat memahami kegunaan konsep saat dapat mencoba, membuat, atau memecahkan sesuatu.",
-    tips: ["Awali sesi dengan satu soal atau tugas kecil.", "Pelajari konsep seperlunya, lalu langsung terapkan pada contoh.", "Gunakan proyek mini atau simulasi untuk materi yang abstrak.", "Catat kesalahan dan ulangi latihan serupa setelah jeda."],
-  },
-  auditori_diskusi: {
-    name: "Auditori / Diskusi",
-    description: "Kamu cenderung terbantu saat mendengar penjelasan, mengucapkan kembali ide, atau bertukar pertanyaan.",
-    tips: ["Jelaskan materi dengan suara seolah mengajar teman.", "Buat sesi tanya jawab singkat bersama teman.", "Rekam rangkuman audio singkat untuk ditinjau kembali.", "Setelah diskusi, tulis kesimpulan utama agar ide penting tetap terdokumentasi."],
-  },
-  reflektif_mandiri: {
-    name: "Reflektif Mandiri",
-    description: "Kamu cenderung nyaman membangun pemahaman dengan membaca, berpikir tenang, dan merangkum sendiri.",
-    tips: ["Tetapkan satu target belajar kecil sebelum mulai.", "Baca materi dalam bagian pendek lalu tulis kembali intinya.", "Simpan pertanyaan yang belum terjawab untuk ditinjau kemudian.", "Akhiri sesi dengan refleksi: apa yang dipahami dan apa langkah berikutnya."],
-  },
-};
+export const subjects: Subject[] = ["Matematika", "Bahasa Indonesia", "PPKN"];
